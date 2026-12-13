@@ -1,0 +1,55 @@
+{
+  "name": "art-construction-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server with Swiss construction calculators (VAT 8.1 %, SIA 118 deadlines and retention, SIA 416 areas, ACIP price ranges). Every answer links to the matching free tool on art-construction.ch. No AI API calls, no network access.",
+  "type": "module",
+  "bin": {
+    "art-construction-mcp": "src/index.js"
+  },
+  "main": "src/serveur.js",
+  "exports": {
+    ".": "./src/serveur.js",
+    "./calculs": "./src/calculs.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "switzerland",
+    "swiss",
+    "construction",
+    "vat",
+    "mwst",
+    "tva",
+    "sia-118",
+    "sia-416",
+    "acip",
+    "cfc",
+    "bkp"
+  ],
+  "author": "Art Construction (https://art-construction.ch)",
+  "license": "MIT",
+  "homepage": "https://art-construction.ch/outils/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/art-construction-ch/art-construction-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/art-construction-ch/art-construction-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0 || ^4.0.0"
+  }
+}

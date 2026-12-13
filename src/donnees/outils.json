@@ -1,0 +1,1597 @@
+{
+ "source": "https://art-construction.ch/outils/",
+ "outils": [
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Appels d'offres & SIA 451",
+   "titre": "Radar Marchés Publics (Simap & Cantons)",
+   "mots": "Simap · AIMP",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/appels-offres-sia-451/radar-marches-publics-suisse-simap/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Appels d'offres & SIA 451",
+   "titre": "Radar chantiers privés",
+   "mots": "Mises à l'enquête",
+   "resume": "Demandes de permis de construire publiées : commune, canton, métiers concernés",
+   "url": "https://art-construction.ch/enquetes-publiques/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Appels d'offres & SIA 451",
+   "titre": "Convertisseur SIA 451 (.crbx / .01s)",
+   "mots": "SIA 451 · .crbx · .01s",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/appels-offres-sia-451/convertisseur-sia-451-crbx-01s-excel/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Appels d'offres & SIA 451",
+   "titre": "Lecteur BIM (IFC) & Extracteur Métrés",
+   "mots": "IFC · SIA 2051",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/appels-offres-sia-451/lecteur-bim-ifc-metre-gratuit-suisse/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Appels d'offres & SIA 451",
+   "titre": "Traducteur CFC ↔ eCCC-Bât ↔ CAN",
+   "mots": "CFC · eCCC-Bât · CAN",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/appels-offres-sia-451/traducteur-codes-cfc-eccc-bat-can/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Appels d'offres & SIA 451",
+   "titre": "Seuils Marchés Publics (AIMP) par Canton",
+   "mots": "AIMP",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/appels-offres-sia-451/seuils-marches-publics-aimp-cantons/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Appels d'offres & SIA 451",
+   "titre": "Studio Lecteur & éditeur d'appels d'offres SIA 451",
+   "mots": "Descriptifs .01s, XML et .crbx",
+   "resume": "Descriptifs .01s, XML et .crbx",
+   "url": "https://art-construction.ch/logiciels/lecteur-editeur-sia-451/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Métrés & BIM",
+   "titre": "Studio Take-Off & Métré sur plan PDF",
+   "mots": "Plan PDF, échelle et quantités",
+   "resume": "Plan PDF, échelle et quantités",
+   "url": "https://art-construction.ch/logiciels/take-off-metre-pdf/"
+  },
+  {
+   "famille": "Appels d'offres & métrés",
+   "groupe": "Métrés & BIM",
+   "titre": "Studio Visionneuse & Inspecteur BIM-IFC 3D",
+   "mots": "Maquette IFC en 3D et quantités",
+   "resume": "Maquette IFC en 3D et quantités",
+   "url": "https://art-construction.ch/logiciels/bim-ifc-studio/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Organisation de chantier",
+   "titre": "Studio Plan d'installation de chantier 2D",
+   "mots": "Grues, bennes et cantonnements",
+   "resume": "Grues, bennes et cantonnements",
+   "url": "https://art-construction.ch/logiciels/pic-studio/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Organisation de chantier",
+   "titre": "Studio Plan d'installation, grue et échafaudage",
+   "mots": "Grue, accès pompiers, échafaudage",
+   "resume": "Grue, accès pompiers, échafaudage",
+   "url": "https://art-construction.ch/logiciels/studio-pic-grue-echafaudage/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Organisation de chantier",
+   "titre": "Éditeur de planning Gantt BTP & jalons OTConst/SUVA",
+   "mots": "Planning, chemin critique et jalons",
+   "resume": "Planning, chemin critique et jalons",
+   "url": "https://art-construction.ch/logiciels/editeur-gantt-suva/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Organisation de chantier",
+   "titre": "Planificateur visuel et capacité du carnet CFC",
+   "mots": "Mur d'engagements sur 6 semaines par équipe",
+   "resume": "Mur d'engagements sur 6 semaines par équipe",
+   "url": "https://art-construction.ch/logiciels/planificateur-capacite-engagements-cfc/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Organisation de chantier",
+   "titre": "PV de chantier par la voix",
+   "mots": "",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/pv-chantier-vocal-ia/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Sécurité et occupation du terrain",
+   "titre": "Studio MSST CFST 6508 et fiches procédures QR",
+   "mots": "Fiche procédure de chantier en 12 étapes",
+   "resume": "Fiche procédure de chantier en 12 étapes",
+   "url": "https://art-construction.ch/logiciels/studio-msst-procedures-qr-suisse/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Sécurité et occupation du terrain",
+   "titre": "Générateur Plan Sécurité SUVA / OTConst",
+   "mots": "OTConst · SUVA",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/generateur-plan-securite-chantier-otconst-suva/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Sécurité et occupation du terrain",
+   "titre": "Tarifs Domaine Public (Bennes / Grues)",
+   "mots": "Domaine public",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/tarifs-occupation-domaine-public-benne-echafaudage/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Sécurité et occupation du terrain",
+   "titre": "01. Installations de chantier",
+   "mots": "SIA 118 / OTConst",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/01-installations-chantier-securite-suva/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Sécurité et occupation du terrain",
+   "titre": "13. Échafaudages",
+   "mots": "SIA 222 / OTConst",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/13-echafaudages-facade-toiture-sia-222-suva/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Modèles liés",
+   "titre": "Plan de sécurité OTConst",
+   "mots": "DOC 22 · DOCX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/modele-plan-securite-chantier-otconst-art-4-suva/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Modèles liés",
+   "titre": "Domaine public & signalisation",
+   "mots": "DOC 30 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/dossier-occupation-domaine-public-benne-signalisation-vss/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Modèles liés",
+   "titre": "Incendie sur chantier & permis de feu",
+   "mots": "DOC 11 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/incendie-chantier-responsabilite-art-376-co-permis-de-feu/"
+  },
+  {
+   "famille": "Chantier, planning & sécurité",
+   "groupe": "Modèles liés",
+   "titre": "DOE & notices d'entretien",
+   "mots": "DOC 39 · DOCX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/pack-doe-carnet-entretien-garantie-sia-469/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "02. Démolition & Polluants",
+   "mots": "OLED Art. 16 / OTConst",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/02-demolition-amiante-oled-dechets/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "03. Terrassement & Fouilles",
+   "mots": "SIA 267 / OTConst",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/03-terrassement-foisonnement-blindage-fouilles/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "04. Génie civil & Canalisations",
+   "mots": "SIA 190 / VSS",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/04-genie-civil-canalisations-enrobes-pentes/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "05. Fondations spéciales",
+   "mots": "SIA 267",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/05-fondations-speciales-pieux-parois-clouees/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "06. Béton armé & Maçonnerie",
+   "mots": "SIA 262 / SIA 266 / SIA 414",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/06-beton-arme-maconnerie-classes-exposition/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "07. Charpente bois",
+   "mots": "SIA 265",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/07-charpente-bois-sections-humidite-sia-265/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "08. Construction métallique",
+   "mots": "SIA 263 / EN 1090",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/08-construction-metallique-serrurerie-en-1090/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "Studio Statique chantier (mur porteur, poutrelles, pannes)",
+   "mots": "Linteau, poutre et panne sous la neige",
+   "resume": "Linteau, poutre et panne sous la neige",
+   "url": "https://art-construction.ch/logiciels/studio-statique-mur-porteur/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "Studio Fouilles, talus et soutènement (OTConst, SIA 267)",
+   "mots": "Talus, blindage et mur de soutènement",
+   "resume": "Talus, blindage et mur de soutènement",
+   "url": "https://art-construction.ch/logiciels/studio-fouilles-talus-soutenement/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Gros œuvre & structure",
+   "titre": "Studio Geo-Scanner parcellaire et contraintes Suisse",
+   "mots": "Parcelle, cadastre et contraintes",
+   "resume": "Parcelle, cadastre et contraintes",
+   "url": "https://art-construction.ch/logiciels/geo-scanner-btp/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "09. Étanchéité toitures plates",
+   "mots": "SIA 271",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/09-etancheite-toiture-plate-releves-sia-271/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "10. Couverture (Tuiles/Ardoises)",
+   "mots": "SIA 232/1",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/10-couverture-toiture-pente-minimale-sia-232/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "11. Ferblanterie",
+   "mots": "SIA 232/2",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/11-ferblanterie-cheneaux-descente-pluviale-sia-232/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "12. Façades & Isolation ITE",
+   "mots": "SIA 243 / SIA 233 / AEAI",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/12-isolation-facade-ite-ventillee-sia-243-aeai/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "14. Fenêtres & Portes ext.",
+   "mots": "SIA 331 / SIGaB 002",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/14-fenetres-portes-exterieures-uw-sia-331/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "19. Photovoltaïque & Solaire",
+   "mots": "SIA 2057 / AEAI",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/19-panneaux-solaires-photovoltaiques-sia-2057-aeai/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "Studio Coupe de paroi (valeur U, déphasage, Glaser)",
+   "mots": "Paroi couche par couche, valeur U",
+   "resume": "Paroi couche par couche, valeur U",
+   "url": "https://art-construction.ch/logiciels/studio-coupe-paroi/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "Studio Isolation (thermique, humidité, acoustique, incendie)",
+   "mots": "Paroi, vapeur, bruit et feu",
+   "resume": "Paroi, vapeur, bruit et feu",
+   "url": "https://art-construction.ch/logiciels/studio-isolation/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "Studio Ponts thermiques 2D (valeur Psi, fRsi, moisissure)",
+   "mots": "Valeur Psi et risque de moisissure",
+   "resume": "Valeur Psi et risque de moisissure",
+   "url": "https://art-construction.ch/logiciels/studio-ponts-thermiques-2d/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "Studio Pompe à chaleur, bruit voisinage OPB et solaire",
+   "mots": "PAC, bruit chez le voisin et solaire",
+   "resume": "PAC, bruit chez le voisin et solaire",
+   "url": "https://art-construction.ch/logiciels/studio-pac-solaire-bruit-opb/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "Thermique (Valeur U MoPEC) & Rosée",
+   "mots": "MoPEC · SIA 380/1 · SIA 180",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/calculateur-valeur-u-mopec-point-de-rosee-sia-180/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "Acoustique (SIA 181) & Cercle Bruit PAC",
+   "mots": "SIA 181",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/calculateur-acoustique-sia-181-cercle-bruit-pac/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Enveloppe, isolation & énergie",
+   "titre": "Subventions « Programme Bâtiments 2026 »",
+   "mots": "Programme Bâtiments · MoPEC",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/simulateur-subventions-programme-batiments-cantons/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Installations techniques",
+   "titre": "15. Électricité (Courants F/f)",
+   "mots": "NIBT (NIN) / OIBT",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/15-electricite-nibt-zones-salle-de-bain-oibt/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Installations techniques",
+   "titre": "16. Chauffage & PAC",
+   "mots": "SIA 384/1 / SIA 384/6",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/16-chauffage-pompe-a-chaleur-sol-sia-384/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Installations techniques",
+   "titre": "17. Ventilation (CVC)",
+   "mots": "SIA 382/1 / SIA 382/5",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/17-ventilation-double-flux-debits-sia-382/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Installations techniques",
+   "titre": "18. Installations sanitaires",
+   "mots": "Directives SSIGE W3 / SN 592000",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/18-sanitaire-eau-potable-ssige-w3-evacuation/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Installations techniques",
+   "titre": "20. Domotique & Bornes VE",
+   "mots": "SIA 2060 / SIA 386.110",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/20-domotique-bornes-recharge-voiture-sia-2060/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Installations techniques",
+   "titre": "31. Ascenseurs",
+   "mots": "SIA 370.001 / SIA 500",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/31-ascenseurs-monte-charges-dimensions-sia-500/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Installations techniques",
+   "titre": "32. Cheminées & Poêles",
+   "mots": "AEAI / SIA 384/1",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/32-cheminees-poeles-bois-conduit-fumee-aeai/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "21. Chapes (Ciment/Anhydrite)",
+   "mots": "SIA 251",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/21-chapes-ciment-anhydrite-humidite-cm-sia-251/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "22. Plâtrerie & Cloisons sèches",
+   "mots": "SIA 242 / SIA 256",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/22-platrerie-cloisons-faux-plafonds-sia-242/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "23. Carrelage & Faïence",
+   "mots": "SIA 248 / SIA 271/1",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/23-carrelage-faience-humidite-support-sia-248/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "24. Parquets & Sols bois",
+   "mots": "SIA 253",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/24-parquet-sol-bois-humidite-chape-sia-253/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "25. Sols souples & Résines",
+   "mots": "SIA 253 / SIA 252",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/25-sols-souples-pvc-lino-resine-sia-253-252/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "26. Peinture & Tapisserie",
+   "mots": "SIA 257",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/26-peinture-interieure-exterieure-metre-sia-257/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "27. Menuiserie intérieure",
+   "mots": "SIA 343 / AEAI",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/27-menuiserie-interieure-portes-ei30-sia-343/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "28. Cuisines agencées",
+   "mots": "SIA 350",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/28-cuisines-agencees-norme-sms-euro-sia-350/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "29. Vitrerie & Miroiterie",
+   "mots": "SIA 329 / SIGaB 002",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/29-vitrerie-miroiterie-verre-securite-sigab-002/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "30. Stores & Volets",
+   "mots": "SIA 342",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/30-stores-lamelles-bso-volets-vent-sia-342/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "33. Aménagements extérieurs",
+   "mots": "SIA 318",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/33-amenagements-exterieurs-pavage-cloture-sia-318/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "34. Piscines enterrées",
+   "mots": "SIA 385/9 / MoPEC",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/34-piscines-enterrees-permis-chauffage-sia-385/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Second œuvre & aménagements",
+   "titre": "35. Nettoyage de chantier",
+   "mots": "SIA 118",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/normes-metiers-sia/35-nettoyage-fin-de-chantier-reception-sia-118/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Abaques valeur U & point de rosée",
+   "mots": "DOC 28 · PDF · XLSX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/abaques-isolation-valeur-u-sia-380-1-point-de-rosee/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Subventions Programme Bâtiments",
+   "mots": "DOC 27 · PDF · XLSX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/guide-subventions-programme-batiments-2026-cantons-excel/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Écobilan & carbone KBOB",
+   "mots": "DOC 29 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/base-donnees-ecobilan-carbone-kbob-cfc-sia-2032/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Acoustique SIA 181 & bruit des PAC",
+   "mots": "DOC 38 · PDF · XLSX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/memo-acoustique-sia-181-validation-bruit-pac-cercle-bruit/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Amiante/PCB & déchets OLED",
+   "mots": "DOC 23 · PDF · XLSX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/kit-diagnostic-amiante-plan-elimination-dechets-oled-omod/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Fouille & réseaux souterrains",
+   "mots": "DOC 31 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/protocole-securite-fouille-plans-reseaux-souterrains-sia-405/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Foisonnement & camions",
+   "mots": "DOC 32 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/table-geotechnique-foisonnement-terres-rotations-camions/"
+  },
+  {
+   "famille": "Corps d'état",
+   "groupe": "Modèles liés",
+   "titre": "Mémo des tolérances SIA",
+   "mots": "DOC 08 · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/memo-chantier-checklist-tolerances-normes-sia-pdf/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Calculs et normes",
+   "titre": "Surfaces & Volumes (SIA 416 / 380/1)",
+   "mots": "SIA 416 · SIA 380/1",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/calculateur-surfaces-volumes-sia-416-sre-ibus/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Calculs et normes",
+   "titre": "Diagnostic Parasismique (SIA 261 / 269/8)",
+   "mots": "SIA 261 · SIA 269/8",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/diagnostic-zone-sismique-renovation-sia-261-269/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Calculs et normes",
+   "titre": "Configurateur PMR « Sans Obstacles »",
+   "mots": "SIA 500",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/configurateur-norme-sia-500-dimensions-pmr/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Calculs et normes",
+   "titre": "Incendie AEAI & Charge de Neige SIA 261",
+   "mots": "AEAI · SIA 261",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/protection-incendie-aeai-calcul-charge-neige-sia-261/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Permis et territoire",
+   "titre": "Lois Cantonales & Indices IBUS / IOS",
+   "mots": "IBUS · IOS · CUS · COS",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/comparateur-lois-constructions-cantons-ibus-ios-cus/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Permis et territoire",
+   "titre": "Enquête Publique vs Dispense de Permis",
+   "mots": "Permis de construire · Mise à l'enquête",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/assistant-permis-construire-dispense-enquete-cantons/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Permis et territoire",
+   "titre": "Zones Radon (300 Bq), Eaux S1–S3 & Crues",
+   "mots": "ORaP · Eaux S1–S3",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/obligations-radon-protection-eaux-dangers-naturels/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Budget et honoraires",
+   "titre": "Honoraires Architecte & Ingénieur (SIA 102)",
+   "mots": "SIA 102 · SIA 103",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/simulateur-honoraires-architecte-ingenieur-sia-102-103/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Budget et honoraires",
+   "titre": "Budget Global d'Opération (CFC 0 à 9)",
+   "mots": "CFC 0 à 9",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/calculateur-budget-global-cfc-0-a-9-frais-secondaires/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Budget et honoraires",
+   "titre": "Indice des Prix des 26 Cantons & 40 Villes",
+   "mots": "Indice ACIP",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/indice-prix-construction-26-cantons-villes-suisse/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Budget et honoraires",
+   "titre": "Indice des Prix ACIP (CFC × Cantons)",
+   "mots": "",
+   "resume": "",
+   "url": "https://art-construction.ch/indice-acip/"
+  },
+  {
+   "famille": "Études, permis & urbanisme",
+   "groupe": "Modèles liés",
+   "titre": "Permis ou dispense par canton",
+   "mots": "DOC 36 · PDF · XLSX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/guide-permis-de-construire-dispenses-enquete-cantons/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Calculer les coûts",
+   "titre": "Simulateur Coût Salarié & Tarif Régie",
+   "mots": "CN 2026 · CCT-SOR",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/salaires-charges-rh/simulateur-cout-ouvrier-tarif-regie/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Calculer les coûts",
+   "titre": "Charges Sociales Patronales (26 Cantons)",
+   "mots": "SUVA · FAR · RESOR · CAFIB",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/salaires-charges-rh/charges-sociales-patronales-batiment-cantons/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Calculer les coûts",
+   "titre": "Repas (16/18 CHF), Trajets & Km",
+   "mots": "CN · CCT-SOR",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/salaires-charges-rh/indemnite-repas-temps-trajet-chantier-cct/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Calculer les coûts",
+   "titre": "Coût Apprenti (CFC/AFP) & Aides",
+   "mots": "Apprentissage CFC · AFP",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/salaires-charges-rh/salaire-cout-apprenti-batiment-suisse/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Calculer les coûts",
+   "titre": "Délais de Congé, Maladie & Abandon Poste",
+   "mots": "CN · art. 337d CO",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/salaires-charges-rh/delai-conge-maladie-abandon-poste-construction/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Calculer les coûts",
+   "titre": "Permis Frontaliers (G/B/L) & Annonce ORP",
+   "mots": "ORP · Permis G/B/L",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/salaires-charges-rh/recrutement-frontalier-annonce-orp-batiment/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Calculer les coûts",
+   "titre": "Simulateur coût horaire patronal CN et CCT BTP",
+   "mots": "Du salaire horaire au tarif de régie",
+   "resume": "Du salaire horaire au tarif de régie",
+   "url": "https://art-construction.ch/logiciels/simulateur-rh-cct/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "Simulateur Salaire Brut/Net BTP suisse",
+   "mots": "Du brut au net, et du net au brut",
+   "resume": "Du brut au net, et du net au brut",
+   "url": "https://art-construction.ch/logiciels/salaire-brut-net-btp/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "Logiciel Fiche de Paie BTP suisse",
+   "mots": "Fiche de paie en PDF, avec logo",
+   "resume": "Fiche de paie en PDF, avec logo",
+   "url": "https://art-construction.ch/logiciels/fiche-paie-btp-suisse/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "Contrat de travail BTP suisse",
+   "mots": "Contrat de travail à compléter",
+   "resume": "Contrat de travail à compléter",
+   "url": "https://art-construction.ch/logiciels/contrat-travail-btp-suisse/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "Solde de tout compte et certificat de travail",
+   "mots": "Solde, délais de congé, certificat",
+   "resume": "Solde, délais de congé, certificat",
+   "url": "https://art-construction.ch/logiciels/solde-tout-compte-certificat-travail/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "Intempéries (LACI) et heures flexibles",
+   "mots": "Intempéries et compteur d'heures",
+   "resume": "Intempéries et compteur d'heures",
+   "url": "https://art-construction.ch/logiciels/intemperies-laci-heures-flexibles/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "Pré-contrôle de conformité CCT",
+   "mots": "Repérer les écarts avant un contrôle",
+   "resume": "Repérer les écarts avant un contrôle",
+   "url": "https://art-construction.ch/logiciels/precontrole-conformite-cct/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "Permis de travail suisse BTP (G, B, L, C)",
+   "mots": "Permis, annonce et équivalence CFC",
+   "resume": "Permis, annonce et équivalence CFC",
+   "url": "https://art-construction.ch/logiciels/permis-travail-suisse-btp/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Studios Paie & RH BTP",
+   "titre": "CV BTP suisse avec passeport sécurité",
+   "mots": "CV suisse, SUVA et OTConst",
+   "resume": "CV suisse, SUVA et OTConst",
+   "url": "https://art-construction.ch/logiciels/cv-btp-suisse-passeport-securite/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Modèles liés",
+   "titre": "Coût horaire ouvrier",
+   "mots": "DOC 01 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/classeur-excel-cout-horaire-ouvrier-suisse-2026/"
+  },
+  {
+   "famille": "Salaires, Charges & RH",
+   "groupe": "Modèles liés",
+   "titre": "Repas, km & trajets par CCT",
+   "mots": "DOC 26 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/referentiel-indemnites-repas-km-trajets-cct/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Studio Devis Suisse",
+   "mots": "",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Comparateur SIA 118 vs CO Révisé 2026",
+   "mots": "SIA 118 · CO 2026",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/comparateur-sia-118-code-obligations-2026/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Urgence Impayés & Hypothèque Légale",
+   "mots": "Art. 837 CC",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/hypotheque-legale-artisans-delai-4-mois/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Calculateur d'Avenants (±20 % Art. 86)",
+   "mots": "SIA 118 · art. 86",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/calculateur-avenant-variation-20-pourcent-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Rapports de Régie & Délais Contestation",
+   "mots": "SIA 118 · art. 47",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/modele-rapport-regie-quotidien-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Calculateur Renchérissement (KBOB)",
+   "mots": "KBOB · SIA 122 · SIA 123",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/calculateur-rencherissement-kbob-sia-122-123/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Contrats EG : 12 Clauses Abusives",
+   "mots": "Entreprise générale · Prorata",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/clauses-abusives-contrat-entreprise-generale-prorata/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Responsabilité Solidaire Sous-Traitants",
+   "mots": "Art. 5 LDet",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/responsabilite-solidaire-controle-sous-traitant-ldet/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Intempéries, Gel, Canicule & Arrêt",
+   "mots": "SECO · ICI",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/arret-chantier-intemperies-gel-canicule-seco/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Assurances RC Entreprise vs ATC",
+   "mots": "RC entreprise · ATC",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/comparateur-assurance-rc-entreprise-atc-construction/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Cautionnement vs Retenue en Cash (10%)",
+   "mots": "SIA 118 · art. 181",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/simulateur-cautionnement-retenue-garantie-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Contrats, devis & garanties",
+   "titre": "Temps Unitaires (Heures/m²) & Marges",
+   "mots": "Temps unitaires",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/contrats-juridique-sia-118/temps-unitaires-cadences-pose-marge-materiaux/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "PV de réception SIA 118",
+   "mots": "DOC 06 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/modele-pv-reception-travaux-chantier-sia-118-pdf-word/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Kit hypothèque légale",
+   "mots": "DOC 07 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/kit-urgence-hypotheque-legale-artisans-entrepreneurs-modele/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Avis de défaut & devoir d'avis",
+   "mots": "DOC 09 · DOCX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/modeles-lettres-avis-de-defaut-devoir-avis-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Anti-faillite en chantier",
+   "mots": "DOC 10 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/kit-juridique-anti-faillite-chantier-sous-traitant-eg/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Faux indépendant & charges sociales",
+   "mots": "DOC 12 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/faux-independant-batiment-suisse-avs-suva-art-52-lavs/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Dépassement de devis",
+   "mots": "DOC 13 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/dossier-legal-depassement-devis-forfait-metre-co-sia/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Responsabilité pénale & droit d'arrêt",
+   "mots": "DOC 14 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/responsabilite-penale-chantier-art-229-cp-recours-suva/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Imprévus de fouille",
+   "mots": "DOC 15 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/vices-du-sol-rocher-eau-fouille-art-58-sia-118-co/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Constat contradictoire voisins",
+   "mots": "DOC 16 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/degats-fissures-chantier-voisins-art-679-cc-constat/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Résiliation & suspension sur impayé",
+   "mots": "DOC 17 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/pack-legal-resiliation-contrat-suspension-impaye-co/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Tableau des garanties",
+   "mots": "DOC 18 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/tableau-garanties-defauts-caches-prescription-co-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Vol de matériaux & transfert de garde",
+   "mots": "DOC 19 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/vol-materiaux-chantier-accession-art-642-cc-assurance/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Décharge travaux sans permis",
+   "mots": "DOC 20 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/travaux-sans-permis-de-construire-responsabilite-artisan-decharge/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Convention de consortium",
+   "mots": "DOC 21 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/convention-consortium-construction-societe-simple-co/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Retards, pénalités & intempéries",
+   "mots": "DOC 24 · DOCX · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/dossier-arret-chantier-intemperies-canicule-gel-seco-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Sous-traitants & LDet",
+   "mots": "DOC 25 · DOCX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/contrat-sous-traitance-checklist-art-5-ldet/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Compte prorata & clauses d'EG",
+   "mots": "DOC 33 · DOCX · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/kit-contestation-compte-prorata-clauses-abusives-eg/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Facturation du renchérissement",
+   "mots": "DOC 34 · XLSX · DOCX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/dossier-calcul-rencherissement-kbob-sia-122-123/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Modèles juridiques",
+   "titre": "Cautionnement solidaire",
+   "mots": "DOC 35 · DOCX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/pack-liberation-retenue-garantie-cautionnement-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Prévention des fraudes : les 26 anomalies (guide)",
+   "mots": "FRAUDE 01 · PDF · DOCX",
+   "resume": "Prévention des fraudes du bâtiment suisse : le guide des 26 anomalies, le scanner et 13 dossiers",
+   "url": "https://art-construction.ch/outils/dossiers/prevention-fraudes-batiment-suisse/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Sociétés phénix et faillites en chaîne",
+   "mots": "FRAUDE 02 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/faillites-en-chaine-societes-phenix-loi-2025/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Fossoyeurs d'entreprises (Mantelhandel)",
+   "mots": "FRAUDE 03 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/fossoyeurs-entreprises-mantelhandel-art-684a-co/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Prête-nom et gérant de paille",
+   "mots": "FRAUDE 04 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/prete-nom-gerant-paille-responsabilite-famille-avs/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Sociétés taxis et rétrocession de salaire",
+   "mots": "FRAUDE 05 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/societes-taxis-fausses-factures-retrocession-salaire/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Rétention abusive de la garantie de 2 ans",
+   "mots": "FRAUDE 06 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/retention-abusive-garantie-2-ans-entreprise-generale/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Chantage aux faux défauts en fin de chantier",
+   "mots": "FRAUDE 07 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/chantage-faux-defauts-fin-chantier-expertise-cpc/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Abus du compte prorata et pénalités fantômes",
+   "mots": "FRAUDE 08 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/abus-compte-prorata-penalites-fantomes-sia-118/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Hypothèque légale abusive avant une vente",
+   "mots": "FRAUDE 09 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/chantage-hypotheque-legale-abusive-art-839-cc/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Soumissions truquées et cartels",
+   "mots": "FRAUDE 10 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/soumissions-truquees-cartels-offres-couverture-comco/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Dumping salarial, travail au noir et LSE",
+   "mots": "FRAUDE 11 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/dumping-salarial-travail-au-noir-location-services-lse/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Substitution de matériaux, dol et métrés gonflés",
+   "mots": "FRAUDE 12 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/substitution-materiaux-dol-garantie-10-ans-metres-gonfles/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Décharges, terres polluées et amiante",
+   "mots": "FRAUDE 13 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/fraude-decharges-terres-polluees-amiante-oled/"
+  },
+  {
+   "famille": "Contrats, juridique & fraudes",
+   "groupe": "Prévention des fraudes",
+   "titre": "Escroquerie à l'acompte et dépannage",
+   "mots": "FRAUDE 14 · PDF · DOCX",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/escroquerie-acompte-travaux-commencement-execution-depannage/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Coût Parc Fourgons (3,5t), Remorques & RPLP",
+   "mots": "RPLP",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/gestion-flotte-fiscalite/calculateur-cout-fourgon-utilitaire-remorque-rplp/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Barème Location Interne Machines (SSE)",
+   "mots": "SSE",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/gestion-flotte-fiscalite/bareme-location-interne-amortissement-machines-chantier/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Guide & Calculateur TVA Bâtiment (8,1 %)",
+   "mots": "TVA 8,1 %",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/gestion-flotte-fiscalite/calculateur-tva-construction-acomptes-retenue/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Calendrier Patron & Travaux en Cours (TEC)",
+   "mots": "TEC · .ics",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/gestion-flotte-fiscalite/calendrier-patron-bouclement-travaux-en-cours-tec/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Valorisation & Cession PME Bâtiment",
+   "mots": "Méthode des praticiens",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/gestion-flotte-fiscalite/simulateur-valorisation-prix-vente-entreprise-batiment/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Cockpit patron : polyvalence et trésorerie",
+   "mots": "Matrice « qui remplace qui »",
+   "resume": "Matrice « qui remplace qui »",
+   "url": "https://art-construction.ch/logiciels/cockpit-patron-polyvalence-tresorerie-pme/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Générateur de QR-facture suisse",
+   "mots": "",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/generateur-qr-facture-suisse/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Gestion et fiscalité",
+   "titre": "Portail client par Magic Link",
+   "mots": "",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/simulateur-portail-client-magic-link/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Modèles liés",
+   "titre": "Devis & soumission par CFC",
+   "mots": "DOC 02 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/modele-devis-bordereau-soumission-cfc-excel/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Modèles liés",
+   "titre": "Rapports de régie & avenants",
+   "mots": "DOC 03 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/modele-rapport-de-regie-suivi-avenants-excel-sia-118/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Modèles liés",
+   "titre": "Décompte final & retenue",
+   "mots": "DOC 04 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/calculateur-excel-decompte-final-acomptes-retenue-sia-118/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Modèles liés",
+   "titre": "Rentabilité prévu / réel",
+   "mots": "DOC 05 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/grille-excel-suivi-rentabilite-marge-chantier/"
+  },
+  {
+   "famille": "Gestion d'entreprise & finances",
+   "groupe": "Modèles liés",
+   "titre": "Coûts fourgons, machines & RPLP",
+   "mots": "DOC 37 · XLSX · PDF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/dossiers/catalogue-cout-parc-machines-fourgons-rplp-excel/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Simulateur de budget travaux et rénovation",
+   "mots": "Fourchette selon l'indice ACIP et le canton",
+   "resume": "Fourchette selon l'indice ACIP et le canton",
+   "url": "https://art-construction.ch/outils/simulateur-budget-travaux-suisse/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Simulateur de subventions cantonales",
+   "mots": "Aides cantonales et fédérales à la rénovation",
+   "resume": "Aides cantonales et fédérales à la rénovation",
+   "url": "https://art-construction.ch/outils/simulateur-subventions-programme-batiments/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Simulateur d'économie d'impôts sur les travaux",
+   "mots": "Frais déductibles du revenu, par canton",
+   "resume": "Frais déductibles du revenu, par canton",
+   "url": "https://art-construction.ch/outils/simulateur-economie-impots-travaux/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Chiffrage express avant achat immobilier",
+   "mots": "Rénovation à prévoir selon l'état du bien",
+   "resume": "Rénovation à prévoir selon l'état du bien",
+   "url": "https://art-construction.ch/outils/chiffrage-renovation-avant-achat-immobilier/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Scanner de devis assisté par IA",
+   "mots": "Postes, prix et points à vérifier",
+   "resume": "Postes, prix et points à vérifier",
+   "url": "https://art-construction.ch/outils/scanner-devis-travaux-ia/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Quiz permis de construire et formalités cantonales",
+   "mots": "Mise à l'enquête, démarches et délais",
+   "resume": "Mise à l'enquête, démarches et délais",
+   "url": "https://art-construction.ch/outils/permis-de-construire-quiz-par-canton/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Vérification de fiabilité d'entreprise et d'acompte",
+   "mots": "Registre du commerce, fiabilité, acompte",
+   "resume": "Registre du commerce, fiabilité, acompte",
+   "url": "https://art-construction.ch/outils/verifier-entreprise-registre-commerce-zefix/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Générateur d'appel d'offres et comparateur de devis",
+   "mots": "3 devis comparables, prêts à envoyer",
+   "resume": "3 devis comparables, prêts à envoyer",
+   "url": "https://art-construction.ch/outils/appel-offres-ppe-regie-3-devis-comparables/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Baromètre des délais d'attente des artisans",
+   "mots": "Carnets de commandes et saison de la construction, données officielles",
+   "resume": "Carnets de commandes et saison de la construction, données officielles",
+   "url": "https://art-construction.ch/outils/delais-attente-artisans-barometre-suisse/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Budget, devis et choix d'entreprise",
+   "titre": "Chiffrage express CFC pour projets de bâtiment",
+   "mots": "Démo pour entreprises du bâtiment",
+   "resume": "Démo pour entreprises du bâtiment",
+   "url": "https://art-construction.ch/outils/chiffrage-express-cfc-demo/"
+  },
+  {
+   "famille": "Propriétaires & PPE",
+   "groupe": "Copropriété",
+   "titre": "Rénovation PPE : Votes & Loyers (OBLF)",
+   "mots": "Art. 647 CC · OBLF",
+   "resume": "",
+   "url": "https://art-construction.ch/outils/ingenierie-physique-urbanisme/simulateur-renovation-ppe-majorite-hausse-loyer-oblf/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Guides par métier",
+   "titre": "Organiser son entreprise",
+   "mots": "260 guides",
+   "resume": "La méthode en 6 piliers, et le système MSST par métier et canton",
+   "url": "https://art-construction.ch/organisation-entreprise-btp/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Guides par métier",
+   "titre": "Suivi de chantier",
+   "mots": "48 guides",
+   "resume": "Direction des travaux, procès-verbaux, régie, réception, défauts",
+   "url": "https://art-construction.ch/portail/guides/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Guides par métier",
+   "titre": "Soumissions et marchés",
+   "mots": "80 guides",
+   "resume": "AIMP et marchés publics, Simap, métré CAN/CRB, SIA 451",
+   "url": "https://art-construction.ch/soumissions/guides/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Guides par métier",
+   "titre": "Emploi et recrutement",
+   "mots": "94 guides",
+   "resume": "CCT, salaire et charges, permis, préavis et protection",
+   "url": "https://art-construction.ch/jobs/guides/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Guides par métier",
+   "titre": "Plans 2D/3D et permis",
+   "mots": "48 guides",
+   "resume": "SIA 400 et 416, surfaces et indices, mise à l’enquête",
+   "url": "https://art-construction.ch/plans/guides/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Guides par métier",
+   "titre": "Outillage, EPI et conformité",
+   "mots": "32 guides",
+   "resume": "Valeurs limites SUVA, vibrations, aspiration, ancrages",
+   "url": "https://art-construction.ch/shop/guides/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation Maçonnerie CFC 201 & Fouilles (Suisse)",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "Formation Maçonnerie CFC 201 & Fouilles (Suisse) — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-201-211-maconnerie-travaux-speciaux-fouilles/terrassement-fouilles-soutenements/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC Béton Armé & Structures",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "Formation CFC Béton Armé & Structures | Académie Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-211-1-beton-arme-construction-structures/armatures-faconnage-mise-en-place/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 212 Échafaudages de Façade en Suisse",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "Formation CFC 212 Échafaudages de Façade en Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-212-echafaudages-facade-ouvrages-provisoires/echafaudage-facade-montage-demontage/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation Charpente Bois CLT CFC 214",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "Formation Charpente Bois CLT CFC 214 | Académie Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-214-charpente-bois-structures-ossatures/bois-materiau-humidite-classes/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 215 Construction Métallique & Façades (Suiss...",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "Formation CFC 215 Construction Métallique & Façades (Suisse) — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-215-construction-metallique-facades-mixtes/acier-nuances-profiles-classes-execution/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 221 Façades Légères & Menuiseries en Suisse",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-221-facades-legeres-menuiseries-exterieures/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 224 Ferblanterie et Couverture en Suisse",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "Formation CFC 224 Ferblanterie et Couverture en Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-224-ferblanterie-couverture-toitures-inclinees/sous-toiture-ventilation-pare-pluie/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "CFC 226 Étanchéité Toitures Plates : Formation Suisse",
+   "mots": "Gros œuvre et enveloppe",
+   "resume": "CFC 226 Étanchéité Toitures Plates : Formation Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-226-etancheite-toitures-plates-ouvrages-enterres/support-pente-pare-vapeur-isolation/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Électricité CFC 232 : Formation Certifiante en Suisse",
+   "mots": "Électricité et courant faible",
+   "resume": "Électricité CFC 232 : Formation Certifiante en Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-232-electricite-installations-courant-fort/schemas-dimensionnement-protection/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "CFC 238 Télécom, Réseaux & Domotique KNX : Formation",
+   "mots": "Électricité et courant faible",
+   "resume": "CFC 238 Télécom, Réseaux & Domotique KNX : Formation — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-238-telecom-reseaux-informatiques-domotique/cablage-cuivre-classes-pose-liaisons/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 241 Chauffage & Pompes à Chaleur en Suisse",
+   "mots": "Chauffage, ventilation et sanitaire",
+   "resume": "Formation CFC 241 Chauffage & Pompes à Chaleur en Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-241-chauffage-pompes-a-chaleur-systemes-thermiques/besoin-chaleur-dimensionnement-production/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 244 : Ventilation & Désenfumage Suisse",
+   "mots": "Chauffage, ventilation et sanitaire",
+   "resume": "Formation CFC 244 : Ventilation & Désenfumage Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-244-ventilation-traitement-air-desenfumage/besoins-air-debits-dimensionnement/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 250 Sanitaire & Eau Potable SSIGE",
+   "mots": "Chauffage, ventilation et sanitaire",
+   "resume": "Formation CFC 250 Sanitaire & Eau Potable SSIGE — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-250-sanitaire-adduction-eau-evacuations/eau-potable-protection-introduction/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation Plâtrerie CFC 271",
+   "mots": "Aménagements intérieurs et finitions",
+   "resume": "Formation Plâtrerie CFC 271 | Construction à Sec Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-271-platrerie-faux-plafonds-cloisons-seches/cloisons-seches-ossature-parements/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC Peintre en Suisse",
+   "mots": "Aménagements intérieurs et finitions",
+   "resume": "",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-272-peinture-traitements-surface-papiers-peints/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "CFC 273 Menuiserie & Portes EI30 : Formation Suisse",
+   "mots": "Aménagements intérieurs et finitions",
+   "resume": "CFC 273 Menuiserie & Portes EI30 : Formation Suisse — 6 modules, 60 chapitres",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-273-menuiserie-interieure-portes-agencements/portes-interieures-pose-jeux-reglage/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 274 Serrurerie & Garde-Corps SIA 358",
+   "mots": "Aménagements intérieurs et finitions",
+   "resume": "",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-274-serrurerie-garde-corps-metallerie-legere/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 281 : Chapes & Mesures CM (SIA 251)",
+   "mots": "Aménagements intérieurs et finitions",
+   "resume": "",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-281-chapes-flottantes-sols-industriels-ragreages/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 282 Carrelage, Étanchéité & Pierres Suisse",
+   "mots": "Aménagements intérieurs et finitions",
+   "resume": "",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-282-carrelage-faience-pierres-naturelles/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Parquet et Sols Bois CFC : Formation Suisse",
+   "mots": "Aménagements intérieurs et finitions",
+   "resume": "",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-283-parquet-sols-bois-poncage/"
+  },
+  {
+   "famille": "Guides & formations",
+   "groupe": "Formations par métier CFC",
+   "titre": "Formation CFC 411 Pavages et Espaces Verts en Suisse",
+   "mots": "Aménagements extérieurs et abords",
+   "resume": "",
+   "url": "https://art-construction.ch/academy/formations-metiers-cfc/cfc-411-amenagements-exterieurs-pavages-espaces-verts/"
+  }
+ ]
+}

@@ -1,0 +1,2104 @@
+{
+ "source": "Barème ACIP 2026 (Art Construction Indice de Prix), pages publiques /indice-acip/",
+ "genere": "2026-12-12",
+ "cantons": [
+  "ZH",
+  "BE",
+  "LU",
+  "UR",
+  "SZ",
+  "OW",
+  "NW",
+  "GL",
+  "ZG",
+  "FR",
+  "SO",
+  "BS",
+  "BL",
+  "SH",
+  "AR",
+  "AI",
+  "SG",
+  "GR",
+  "AG",
+  "TG",
+  "TI",
+  "VD",
+  "VS",
+  "NE",
+  "GE",
+  "JU"
+ ],
+ "unite": "CHF hors TVA",
+ "note": "Fourchette = prix le plus bas et le plus haut des 26 cantons du barème ACIP pour le poste. Repère d'orientation, pas une offre ; TVA 8,1 % en sus.",
+ "pages": [
+  {
+   "page": "cfc-201-terrassements-fouilles",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-201-terrassements-fouilles/",
+   "chapitres": [
+    "CFC 201 Terrassements"
+   ],
+   "codes_cfc": [
+    "201"
+   ],
+   "regie_qualifie": {
+    "min": 90.55,
+    "max": 111.95
+   },
+   "postes": [
+    {
+     "code": "TER-FT-0030",
+     "libelle": {
+      "fr": [
+       "Fouilles en tranchées",
+       "Terrassement mécanique de tranchée non blindée à parois verticales, profondeur de deux mètres un à trois mètres"
+      ],
+      "de": [
+       "Grabenaushub",
+       "Maschineller Aushub eines unverbauten Grabens mit senkrechten Wänden, Tiefe von zwei Metern eins bis drei Meter"
+      ],
+      "it": [
+       "Scavi in trincea",
+       "Scavo meccanico di trincea non sbadacchiata a pareti verticali, profondità da due metri e uno a tre metri"
+      ],
+      "en": [
+       "Trench excavations",
+       "Mechanical excavation of an unshored trench with vertical walls, depth of two metres one to three metres"
+      ]
+     },
+     "unite": "m³",
+     "min": 31.05,
+     "max": 56.5
+    },
+    {
+     "code": "TER-PT-0120",
+     "libelle": {
+      "fr": [
+       "Protection et blindage",
+       "Boisage jointif étayé pour fouille ponctuelle de dimensions un mètre cinquante sur un mètre cinquante et profondeur de…"
+      ],
+      "de": [
+       "Schutz und Verbau",
+       "Abgestützter dichter Holzverbau für Einzelgrube mit Abmessungen von einem Meter fünfzig mal einem Meter fünfzig und Tiefe von…"
+      ],
+      "it": [
+       "Protezione e sbadacchiatura",
+       "Sbadacchiatura a giunti accostati puntellata per scavo puntuale di dimensioni un metro e cinquanta per un metro e cinquanta e profondità di…"
+      ],
+      "en": [
+       "Protection and shoring",
+       "Propped close-boarded shoring for an isolated pit measuring one metre fifty by one metre fifty and a depth of…"
+      ]
+     },
+     "unite": "m²",
+     "min": 42.3,
+     "max": 76.9
+    },
+    {
+     "code": "TER-RF-0010",
+     "libelle": {
+      "fr": [
+       "Remblayages et finitions",
+       "Remblayage et compactage mécaniques de tranchées ou fouilles avec les matériaux d'excavation"
+      ],
+      "de": [
+       "Hinterfüllungen und Abschlussarbeiten",
+       "Maschinelle Hinterfüllung und Verdichtung von Gräben oder Baugruben mit dem Aushubmaterial"
+      ],
+      "it": [
+       "Rinterri e finiture",
+       "Rinterro e compattazione meccanici di trincee o scavi con i materiali di scavo"
+      ],
+      "en": [
+       "Backfilling and finishing",
+       "Mechanical backfilling and compaction of trenches or excavations with the excavated materials"
+      ]
+     },
+     "unite": "m³",
+     "min": 15.1,
+     "max": 27.45
+    },
+    {
+     "code": "TER-TT-0040",
+     "libelle": {
+      "fr": [
+       "Transports et taxes",
+       "Évacuation et transport de terre végétale non polluée vers le site de dépôt, hors taxes de décharge"
+      ],
+      "de": [
+       "Transporte und Gebühren",
+       "Abtransport und Transport nicht verschmutzter Humuserde zum Deponiestandort, ohne Deponiegebühren"
+      ],
+      "it": [
+       "Trasporti e tasse",
+       "Smaltimento e trasporto di terreno vegetale non inquinato al sito di deposito, tasse di discarica escluse"
+      ],
+      "en": [
+       "Transport and fees",
+       "Removal and transport of unpolluted topsoil to the tip site, excluding tipping fees"
+      ]
+     },
+     "unite": "m³",
+     "min": 14.5,
+     "max": 26.4
+    }
+   ]
+  },
+  {
+   "page": "cfc-211-maconnerie-gros-oeuvre",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-211-maconnerie-gros-oeuvre/",
+   "chapitres": [
+    "CFC 211 Maçonnerie",
+    "CFC 211 Béton armé"
+   ],
+   "codes_cfc": [
+    "211"
+   ],
+   "regie_qualifie": {
+    "min": 92.9,
+    "max": 124.45
+   },
+   "postes": [
+    {
+     "code": "MAC-AB-0120",
+     "libelle": {
+      "fr": [
+       "Agglomérés de béton",
+       "Maçonnerie ordinaire en parpaings de béton creux, mur monté simultanément au gros œuvre, maçonnage avec joints remplis…"
+      ],
+      "de": [
+       "Betonsteine",
+       "Gewöhnliches Mauerwerk aus Hohlbetonsteinen, gleichzeitig mit dem Rohbau hochgezogene Wand, Vermauern mit gefüllten Fugen…"
+      ],
+      "it": [
+       "Blocchi di calcestruzzo",
+       "Muratura ordinaria in blocchi di calcestruzzo cavi, muro realizzato contemporaneamente alle opere grezze, muratura con giunti riempiti…"
+      ],
+      "en": [
+       "Concrete blocks",
+       "Ordinary masonry in hollow concrete blocks, wall built simultaneously with the structural work, bricklaying with filled joints…"
+      ]
+     },
+     "unite": "m²",
+     "min": 141.45,
+     "max": 257.25
+    },
+    {
+     "code": "MAC-IC-0190",
+     "libelle": {
+      "fr": [
+       "Isolations contre murs et plafonds",
+       "Panneaux isolants fixés contre la maçonnerie, panneaux de fibres minérales, fibres de verre sans pare-vapeur, densité…"
+      ],
+      "de": [
+       "Dämmungen an Wänden und Decken",
+       "Dämmplatten, am Mauerwerk befestigt, Mineralfaserplatten, Glasfasern ohne Dampfsperre, Dichte…"
+      ],
+      "it": [
+       "Isolamenti contro pareti e soffitti",
+       "Pannelli isolanti fissati contro la muratura, pannelli di fibre minerali, fibre di vetro senza freno al vapore, densità…"
+      ],
+      "en": [
+       "Insulation against walls and ceilings",
+       "Insulating boards fixed against the masonry, mineral fibre boards, glass fibre without vapour barrier, density…"
+      ]
+     },
+     "unite": "m²",
+     "min": 49.2,
+     "max": 89.5
+    },
+    {
+     "code": "BET-CD-0080",
+     "libelle": {
+      "fr": [
+       "Coffrages pour dalles, sommiers, poutres, parapets",
+       "Coffrage de dalles horizontales, coffrage de type trois-un, épaisseur de dalle inférieure ou égale à trente-cinq…"
+      ],
+      "de": [
+       "Schalungen für Decken, Unterzüge, Balken, Brüstungen",
+       "Schalung horizontaler Platten, Schalung Typ drei-eins, Plattendicke höchstens fünfunddreissig…"
+      ],
+      "it": [
+       "Casseforme per solai, travi di ripartizione, travi, parapetti",
+       "Cassaforma di solai orizzontali, cassaforma di tipo tre-uno, spessore del solaio inferiore o uguale a trentacinque…"
+      ],
+      "en": [
+       "Formwork for slabs, beams, girders, parapets",
+       "Formwork for horizontal slabs, formwork type three-one, slab thickness less than or equal to thirty-five…"
+      ]
+     },
+     "unite": "m²",
+     "min": 95.95,
+     "max": 174.45
+    },
+    {
+     "code": "BET-CJ-0120",
+     "libelle": {
+      "fr": [
+       "Coffrages pour joints",
+       "Coffrage de joints à battue dépourvu d'aciers transversaux, pour fondations, battue sur la demi-hauteur de la…"
+      ],
+      "de": [
+       "Schalungen für Fugen",
+       "Schalung von Fugen mit Anschlag ohne Querstahl, für Fundamente, Anschlag auf der halben Höhe der…"
+      ],
+      "it": [
+       "Casseforme per giunti",
+       "Cassaforma di giunti a battuta privi di acciai trasversali, per fondazioni, battuta a metà altezza della…"
+      ],
+      "en": [
+       "Formwork for joints",
+       "Formwork for rebated joints without transverse steel, for foundations, rebate at half the height of the…"
+      ]
+     },
+     "unite": "m²",
+     "min": 151.4,
+     "max": 275.3
+    }
+   ]
+  },
+  {
+   "page": "cfc-213-charpente-metallique",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-213-charpente-metallique/",
+   "chapitres": [
+    "CFC 213 Charpente métallique"
+   ],
+   "codes_cfc": [
+    "213"
+   ],
+   "regie_qualifie": {
+    "min": 109.1,
+    "max": 134.9
+   },
+   "postes": [
+    {
+     "code": "CMT-CF-0390",
+     "libelle": {
+      "fr": [
+       "Chevêtres, fermes et sommiers",
+       "Sommiers rectilignes à âme pleine composés et soudés, de hauteur constante, simples, avec plaques d'extrémité…"
+      ],
+      "de": [
+       "Wechsel, Binder und Unterzüge",
+       "Geradlinige Unterzüge mit vollem Steg, zusammengesetzt und geschweisst, konstante Höhe, einfach, mit Stirnplatten…"
+      ],
+      "it": [
+       "Cordoli, capriate e travi di ripartizione",
+       "Travi di ripartizione rettilinee ad anima piena composte e saldate, di altezza costante, semplici, con piastre di estremità…"
+      ],
+      "en": [
+       "Trimmers, trusses and girders",
+       "Straight girders with solid web, built up and welded, of constant height, simple, with end plates…"
+      ]
+     },
+     "unite": "t",
+     "min": 2256.45,
+     "max": 4103.25
+    },
+    {
+     "code": "CMT-PA-0190",
+     "libelle": {
+      "fr": [
+       "Poutrelles à âme pleine en profil composé soudé",
+       "Poutrelles ajourées réalisées en profilés assemblés par soudure ou découpés ou soudés en alvéoles hexagonales, sans…"
+      ],
+      "de": [
+       "Vollwandträger aus geschweissten Verbundprofilen",
+       "Wabenträger aus Profilen, durch Schweissen zusammengesetzt oder in sechseckigen Waben ausgeschnitten oder geschweisst, ohne…"
+      ],
+      "it": [
+       "Travi ad anima piena in profilo composto saldato",
+       "Travi alveolari realizzate in profilati assemblati per saldatura o tagliati o saldati in alveoli esagonali, senza…"
+      ],
+      "en": [
+       "Plate girders in welded built-up sections",
+       "Castellated beams made of sections assembled by welding or cut or welded into hexagonal cells, without…"
+      ]
+     },
+     "unite": "t",
+     "min": 3020.5,
+     "max": 5492.7
+    },
+    {
+     "code": "CMT-CP-0160",
+     "libelle": {
+      "fr": [
+       "Colonnes et poteaux",
+       "Colonnes nues à âme pleine composées et soudées, tronçons droits à section constante ou bien variable, avec plaques…"
+      ],
+      "de": [
+       "Stützen und Pfosten",
+       "Nackte Stützen mit vollem Steg, zusammengesetzt und geschweisst, gerade Abschnitte mit konstantem oder veränderlichem Querschnitt, mit Platten…"
+      ],
+      "it": [
+       "Colonne e montanti",
+       "Colonne nude ad anima piena composte e saldate, tronchi rettilinei a sezione costante o variabile, con piastre…"
+      ],
+      "en": [
+       "Columns and posts",
+       "Bare columns with solid web, built-up and welded, straight lengths of constant or variable section, with plates…"
+      ]
+     },
+     "unite": "t",
+     "min": 3494.9,
+     "max": 6355.4
+    },
+    {
+     "code": "CMT-EF-0210",
+     "libelle": {
+      "fr": [
+       "Éléments de fermes",
+       "Fermes à âme massive de hauteur variable, composées puis soudées, continues avec liaisons réalisées par soudures…"
+      ],
+      "de": [
+       "Binderelemente",
+       "Binder mit vollem Steg und veränderlicher Höhe, zusammengesetzt und geschweisst, durchlaufend mit Verbindungen durch Schweissnähte…"
+      ],
+      "it": [
+       "Elementi di capriate",
+       "Capriate ad anima piena di altezza variabile, composte e poi saldate, continue con collegamenti realizzati con saldature…"
+      ],
+      "en": [
+       "Truss elements",
+       "Solid-web trusses of variable height, built up then welded, continuous with connections made by welds…"
+      ]
+     },
+     "unite": "t",
+     "min": 2632.4,
+     "max": 4786.95
+    }
+   ]
+  },
+  {
+   "page": "cfc-214-charpente-bois",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-214-charpente-bois/",
+   "chapitres": [
+    "CFC 214 Charpente bois"
+   ],
+   "codes_cfc": [
+    "214"
+   ],
+   "regie_qualifie": {
+    "min": 91.05,
+    "max": 112.6
+   },
+   "postes": [
+    {
+     "code": "CBO-IO-0230",
+     "libelle": {
+      "fr": [
+       "Isolation",
+       "Panneau de fibres minérales issues du verre ou de la roche, de dix-huit à trente-deux kilogrammes par mètre cube…"
+      ],
+      "de": [
+       "Dämmung",
+       "Platte aus Mineralfasern aus Glas oder Gestein, achtzehn bis zweiunddreissig Kilogramm pro Kubikmeter…"
+      ],
+      "it": [
+       "Isolamento",
+       "Pannello di fibre minerali di vetro o di roccia, da diciotto a trentadue chilogrammi per metro cubo…"
+      ],
+      "en": [
+       "Insulation",
+       "Mineral fibre board from glass or rock, eighteen to thirty-two kilograms per cubic metre…"
+      ]
+     },
+     "unite": "m²",
+     "min": 28.75,
+     "max": 52.35
+    },
+    {
+     "code": "CBO-ES-1360",
+     "libelle": {
+      "fr": [
+       "Escaliers",
+       "Revêtement placé sous la frise palière, soigné sur une face, de vingt millimètres d'épaisseur, largeur de quinze à…"
+      ],
+      "de": [
+       "Treppen",
+       "Unter dem Podestparkett verlegter Belag, auf einer Seite sorgfältig bearbeitet, zwanzig Millimeter dick, Breite von fünfzehn bis…"
+      ],
+      "it": [
+       "Scale",
+       "Rivestimento posato sotto il listone del pianerottolo, rifinito su una faccia, da venti millimetri di spessore, larghezza da quindici a…"
+      ],
+      "en": [
+       "Stairs",
+       "Covering laid under the landing strip flooring, finished on one face, twenty millimetres thick, width of fifteen to…"
+      ]
+     },
+     "unite": "ml",
+     "min": 72.7,
+     "max": 132.2
+    },
+    {
+     "code": "CBO-CO-0060",
+     "libelle": {
+      "fr": [
+       "Corniches",
+       "Chanlatte trapézoïdale, section huit sur quatorze"
+      ],
+      "de": [
+       "Gesimse",
+       "Trapezförmige Traufleiste, Querschnitt acht mal vierzehn"
+      ],
+      "it": [
+       "Cornicioni",
+       "Listello trapezoidale, sezione otto per quattordici"
+      ],
+      "en": [
+       "Cornices",
+       "Trapezoidal eaves batten, section eight by fourteen"
+      ]
+     },
+     "unite": "ml",
+     "min": 31.8,
+     "max": 57.85
+    },
+    {
+     "code": "CBO-PA-0280",
+     "libelle": {
+      "fr": [
+       "Parois et plafonds",
+       "Habillage intérieur en lames étrangères à chanfreins, treize millimètres d'épaisseur, largeur minimum huit centimètres…"
+      ],
+      "de": [
+       "Wände und Decken",
+       "Innenverkleidung aus fremden Brettern mit Fasen, dreizehn Millimeter Dicke, Mindestbreite acht Zentimeter…"
+      ],
+      "it": [
+       "Pareti e soffitti",
+       "Rivestimento interno in listoni di altra provenienza con smussi, tredici millimetri di spessore, larghezza minima otto centimetri…"
+      ],
+      "en": [
+       "Walls and ceilings",
+       "Interior lining in non-standard boards with chamfers, thirteen millimetres thick, minimum width eight centimetres…"
+      ]
+     },
+     "unite": "m²",
+     "min": 85.2,
+     "max": 154.9
+    }
+   ]
+  },
+  {
+   "page": "cfc-221-menuiserie-fenetres",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-221-menuiserie-fenetres/",
+   "chapitres": [
+    "CFC 221 Fenêtres et menuiserie"
+   ],
+   "codes_cfc": [
+    "221"
+   ],
+   "regie_qualifie": {
+    "min": 104.9,
+    "max": 129.7
+   },
+   "postes": [
+    {
+     "code": "MEN-FE-0190",
+     "libelle": {
+      "fr": [
+       "Fenêtres et portes-fenêtres à double vitrage ou isolant",
+       "Fenêtre à deux battants, dépourvue de petits bois, cadre allant jusqu'à cinquante-cinq millimètres, pièce d'appui…"
+      ],
+      "de": [
+       "Fenster und Fenstertüren mit Doppel- oder Isolierverglasung",
+       "Zweiflügeliges Fenster ohne Sprossen, Rahmen bis zu fünfundfünfzig Millimetern, Anschlagstück…"
+      ],
+      "it": [
+       "Finestre e porte-finestre a doppio vetro o isolanti",
+       "Finestra a due ante, priva di bastoncini, telaio fino a cinquantacinque millimetri, pezzo d’appoggio…"
+      ],
+      "en": [
+       "Double-glazed or insulating windows and French windows",
+       "Two-casement window, without glazing bars, frame up to fifty-five millimetres, sill piece…"
+      ]
+     },
+     "unite": "pce",
+     "min": 1010.3,
+     "max": 1837.2
+    },
+    {
+     "code": "MEN-FP-0660",
+     "libelle": {
+      "fr": [
+       "Fenêtres et portes-fenêtres à simple vitrage",
+       "Porte vitrée simple et à deux battants, dépourvue de petits bois, châssis de vingt-six millimètres, ossature de…"
+      ],
+      "de": [
+       "Fenster und Fenstertüren mit Einfachverglasung",
+       "Einfache zweiflügelige Glastür, ohne Sprossen, Flügelrahmen von sechsundzwanzig Millimetern, Rahmen von…"
+      ],
+      "it": [
+       "Finestre e porte-finestre a vetro semplice",
+       "Porta a vetri semplice e a due ante, priva di bastoncini, telaio da ventisei millimetri, ossatura di…"
+      ],
+      "en": [
+       "Single-glazed windows and French windows",
+       "Simple double-casement glazed door, without glazing bars, casement of twenty-six millimetres, frame of…"
+      ]
+     },
+     "unite": "m²",
+     "min": 341.9,
+     "max": 621.7
+    },
+    {
+     "code": "MEN-AR-0080",
+     "libelle": {
+      "fr": [
+       "Armoires",
+       "Façade d'armoire unie au-dessus de cadre à deux battants, type en panneau de fibres de moyenne densité doublée côté…"
+      ],
+      "de": [
+       "Schränke",
+       "Glatte Schrankfront über Rahmen mit zwei Türflügeln, Typ aus mitteldichter Faserplatte, beschichtet auf der…"
+      ],
+      "it": [
+       "Armadi",
+       "Facciata di armadio liscia sopra telaio a due ante, tipo in pannello di fibre a media densità rivestita sul lato…"
+      ],
+      "en": [
+       "Cupboards",
+       "Plain cupboard front above a two-door frame, type in medium-density fibreboard lined on the side…"
+      ]
+     },
+     "unite": "m²",
+     "min": 231.5,
+     "max": 420.95
+    },
+    {
+     "code": "MEN-PL-0040",
+     "libelle": {
+      "fr": [
+       "Plinthes et listes",
+       "Plinthe non tablettée allant jusqu'à seize millimètres d'épaisseur, posée au-dessus de murs, tampons compris, de sept à…"
+      ],
+      "de": [
+       "Sockelleisten und Leisten",
+       "Nicht abgedeckte Sockelleiste bis zu sechzehn Millimetern Dicke, über Wänden verlegt, Dübel inbegriffen, von sieben bis…"
+      ],
+      "it": [
+       "Battiscopa e listelli",
+       "Zoccolino non rivestito fino a sedici millimetri di spessore, posato sopra i muri, tasselli compresi, da sette a…"
+      ],
+      "en": [
+       "Skirting boards and trims",
+       "Skirting without capping up to sixteen millimetres thick, laid above walls, plugs included, from seven to…"
+      ]
+     },
+     "unite": "ml",
+     "min": 24.45,
+     "max": 44.4
+    }
+   ]
+  },
+  {
+   "page": "cfc-222-ferblanterie",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-222-ferblanterie/",
+   "chapitres": [
+    "CFC 222 Ferblanterie"
+   ],
+   "codes_cfc": [
+    "222"
+   ],
+   "regie_qualifie": {
+    "min": 113.95,
+    "max": 140.95
+   },
+   "postes": [
+    {
+     "code": "FER-CH-1370",
+     "libelle": {
+      "fr": [
+       "Chéneaux",
+       "Fourniture et pose de fond en biais pour noue encaissée d'un développement de trente-trois centimètres"
+      ],
+      "de": [
+       "Dachrinnen",
+       "Lieferung und Verlegung eines Schrägbodens für eine eingelassene Kehle mit einer Abwicklung von dreiunddreissig Zentimetern"
+      ],
+      "it": [
+       "Grondaie",
+       "Fornitura e posa di fondo obliquo per compluvio incassato di uno sviluppo di trentatré centimetri"
+      ],
+      "en": [
+       "Gutters",
+       "Supply and laying of an angled bottom for a recessed valley with a girth of thirty-three centimetres"
+      ]
+     },
+     "unite": "pce",
+     "min": 105.0,
+     "max": 190.9
+    },
+    {
+     "code": "FER-DV-1090",
+     "libelle": {
+      "fr": [
+       "Descentes et ventilations",
+       "Fourniture et pose de tuyau de cheminée en élément d'un mètre en cuivre laminé, d'un diamètre de dix centimètres"
+      ],
+      "de": [
+       "Fallrohre und Lüftungen",
+       "Lieferung und Verlegung eines Kaminrohrs als Element von einem Meter aus gewalztem Kupfer mit einem Durchmesser von zehn Zentimetern"
+      ],
+      "it": [
+       "Discendenti e ventilazioni",
+       "Fornitura e posa di tubo di camino in elemento di un metro in rame laminato, di un diametro di dieci centimetri"
+      ],
+      "en": [
+       "Downpipes and ventilation",
+       "Supply and laying of a chimney pipe as a one-metre element in rolled copper, with a diameter of ten centimetres"
+      ]
+     },
+     "unite": "pce",
+     "min": 160.85,
+     "max": 292.55
+    },
+    {
+     "code": "FER-GR-0270",
+     "libelle": {
+      "fr": [
+       "Garnitures et recouvrements",
+       "Fourniture et pose de tablette avec revêtement posé sur la toiture de trois à quatre plis, d'un développement de…"
+      ],
+      "de": [
+       "Verkleidungen und Abdeckungen",
+       "Lieferung und Verlegung einer Tafel mit Belag, auf dem Dach in drei bis vier Lagen verlegt, mit einer Abwicklung von…"
+      ],
+      "it": [
+       "Rivestimenti e coperture",
+       "Fornitura e posa di mensola con rivestimento posata sul tetto da tre a quattro strati, di uno sviluppo di…"
+      ],
+      "en": [
+       "Trims and coverings",
+       "Supply and laying of a shelf with covering laid on the roof in three to four layers, with a girth of…"
+      ]
+     },
+     "unite": "ml",
+     "min": 70.4,
+     "max": 128.0
+    },
+    {
+     "code": "FER-NA-0020",
+     "libelle": {
+      "fr": [
+       "Naissances",
+       "Fourniture et pose de naissance simple droite destinée au chéneau demi-rond d'un diamètre de sept virgule cinq…"
+      ],
+      "de": [
+       "Abgänge",
+       "Lieferung und Verlegung eines einfachen geraden Abgangs für eine halbrunde Dachrinne mit einem Durchmesser von sieben Komma fünf…"
+      ],
+      "it": [
+       "Attacchi",
+       "Fornitura e posa di attacco semplice diritto destinato alla gronda semicircolare di un diametro di sette virgola cinque…"
+      ],
+      "en": [
+       "Branch connections",
+       "Supply and laying of a simple straight outlet intended for the half-round gutter with a diameter of seven point five…"
+      ]
+     },
+     "unite": "pce",
+     "min": 84.5,
+     "max": 153.65
+    }
+   ]
+  },
+  {
+   "page": "cfc-224-couverture-etancheite",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-224-couverture-etancheite/",
+   "chapitres": [
+    "CFC 224 Couverture",
+    "CFC 224 Étanchéité et isolation"
+   ],
+   "codes_cfc": [
+    "224"
+   ],
+   "regie_qualifie": {
+    "min": 120.35,
+    "max": 152.1
+   },
+   "postes": [
+    {
+     "code": "COU-LA-0190",
+     "libelle": {
+      "fr": [
+       "Lattages",
+       "Exécution de sous-lattage d'aération avec lattes de quarante-cinq par cinquante millimètres et un écartement de…"
+      ],
+      "de": [
+       "Lattungen",
+       "Ausführung einer Hinterlüftungslattung mit Latten von fünfundvierzig mal fünfzig Millimetern und einem Abstand von…"
+      ],
+      "it": [
+       "Listellature",
+       "Esecuzione di sotto-listellatura di aerazione con listelli di quarantacinque per cinquanta millimetri e un interasse di…"
+      ],
+      "en": [
+       "Battens",
+       "Carrying out ventilation counter-battening with battens of forty-five by fifty millimetres and a spacing of…"
+      ]
+     },
+     "unite": "m²",
+     "min": 12.75,
+     "max": 23.15
+    },
+    {
+     "code": "COU-RF-0320",
+     "libelle": {
+      "fr": [
+       "Revêtements de façades en fibres-ciment",
+       "Fourniture et pose de bordure de rive de deux cent cinquante millimètres pour façade en fibres-ciment ondulé en…"
+      ],
+      "de": [
+       "Fassadenverkleidungen aus Faserzement",
+       "Lieferung und Verlegung einer Randabschlussleiste von zweihundertfünfzig Millimetern für Fassaden aus Wellfaserzement in…"
+      ],
+      "it": [
+       "Rivestimenti di facciata in fibrocemento",
+       "Fornitura e posa di bordo di gronda di duecentocinquanta millimetri per facciata in fibrocemento ondulato in…"
+      ],
+      "en": [
+       "Fibre-cement facade cladding",
+       "Supply and laying of edge trim of two hundred and fifty millimetres for corrugated fibre-cement facade in…"
+      ]
+     },
+     "unite": "ml",
+     "min": 89.4,
+     "max": 162.6
+    },
+    {
+     "code": "ETA-AC-0220",
+     "libelle": {
+      "fr": [
+       "Asphalte coulé",
+       "Fourniture et application à chaud sur support en béton d'une chape en asphalte naturel coulée en une seule couche de…"
+      ],
+      "de": [
+       "Gussasphalt",
+       "Lieferung und heisses Auftragen auf Betonuntergrund eines Estrichs aus Naturasphalt, in einer einzigen Schicht gegossen von…"
+      ],
+      "it": [
+       "Asfalto colato",
+       "Fornitura e applicazione a caldo su supporto in calcestruzzo di un massetto in asfalto naturale colato in un solo strato di…"
+      ],
+      "en": [
+       "Mastic asphalt",
+       "Supply and hot application on a concrete substrate of a natural asphalt screed poured in a single layer of…"
+      ]
+     },
+     "unite": "m²",
+     "min": 74.8,
+     "max": 136.0
+    },
+    {
+     "code": "ETA-IS-0100",
+     "libelle": {
+      "fr": [
+       "Isolations thermiques",
+       "Fourniture et pose libre sur l'écran pare-vapeur de panneaux isolants en mousse rigide de polyuréthane de cent…"
+      ],
+      "de": [
+       "Wärmedämmungen",
+       "Lieferung und lose Verlegung auf der Dampfsperre von Dämmplatten aus Polyurethan-Hartschaum von hundert…"
+      ],
+      "it": [
+       "Isolamenti termici",
+       "Fornitura e posa libera sullo schermo freno al vapore di pannelli isolanti in schiuma rigida di poliuretano da cento…"
+      ],
+      "en": [
+       "Thermal insulation",
+       "Supply and loose laying on the vapour barrier of insulating boards in rigid polyurethane foam of one hundred…"
+      ]
+     },
+     "unite": "m²",
+     "min": 46.65,
+     "max": 84.8
+    }
+   ]
+  },
+  {
+   "page": "cfc-228-volets-stores",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-228-volets-stores/",
+   "chapitres": [
+    "CFC 228 Volets et stores"
+   ],
+   "codes_cfc": [
+    "228"
+   ],
+   "regie_qualifie": {
+    "min": 106.8,
+    "max": 132.1
+   },
+   "postes": [
+    {
+     "code": "STR-CV-0310",
+     "libelle": {
+      "fr": [
+       "Caissons de volets",
+       "Fourniture et pose de caisson de volet saillant en façade à gorge inférieure de sept centimètres de type quatre en tôle…"
+      ],
+      "de": [
+       "Rollladenkästen",
+       "Lieferung und Verlegung eines an der Fassade vorstehenden Rollladenkastens mit unterer Hohlkehle von sieben Zentimetern Typ vier aus Blech…"
+      ],
+      "it": [
+       "Cassonetti per tapparelle",
+       "Fornitura e posa di cassonetto di tapparella sporgente in facciata con gola inferiore di sette centimetri di tipo quattro in lamiera…"
+      ],
+      "en": [
+       "Shutter boxes",
+       "Supply and laying of a blind box projecting from the facade with lower throat of seven centimetres type four in sheet…"
+      ]
+     },
+     "unite": "ml",
+     "min": 231.3,
+     "max": 420.6
+    },
+    {
+     "code": "STR-LA-0540",
+     "libelle": {
+      "fr": [
+       "Lambrequins",
+       "Fourniture et pose de lambrequin vertical à pan incliné de type deux en tôle pliée, incluant les supports galvanisés et…"
+      ],
+      "de": [
+       "Zierblenden",
+       "Lieferung und Verlegung einer vertikalen Blende mit geneigter Fläche Typ zwei aus gekantetem Blech, einschliesslich der verzinkten Halterungen und…"
+      ],
+      "it": [
+       "Mantovane",
+       "Fornitura e posa di mantovana verticale a falda inclinata di tipo due in lamiera piegata, compresi i supporti zincati e i…"
+      ],
+      "en": [
+       "Pelmets",
+       "Supply and laying of a vertical pelmet with inclined face type two in folded sheet, including the galvanised supports and…"
+      ]
+     },
+     "unite": "ml",
+     "min": 129.6,
+     "max": 235.7
+    },
+    {
+     "code": "STR-VR-0030",
+     "libelle": {
+      "fr": [
+       "Volets à rouleaux en bois",
+       "Prix de base proportionnel à la surface pour la fourniture et pose d'un tablier de volet roulant en bois non peint à…"
+      ],
+      "de": [
+       "Rollläden aus Holz",
+       "Flächenproportionaler Grundpreis für Lieferung und Einbau eines unbehandelten Rollladenpanzers aus Holz mit…"
+      ],
+      "it": [
+       "Tapparelle avvolgibili in legno",
+       "Prezzo di base proporzionale alla superficie per la fornitura e posa di un avvolgibile di tapparella in legno non verniciato a…"
+      ],
+      "en": [
+       "Wooden roller shutters",
+       "Base price proportional to the area for the supply and installation of an unpainted wooden roller shutter curtain with…"
+      ]
+     },
+     "unite": "m²",
+     "min": 125.55,
+     "max": 228.35
+    },
+    {
+     "code": "STR-SL-0040",
+     "libelle": {
+      "fr": [
+       "Stores à lamelles",
+       "Prix de base proportionnel à la surface pour la fourniture et pose d'un store à paquet à lamelles bordées et profilées…"
+      ],
+      "de": [
+       "Lamellenstoren",
+       "Flächenproportionaler Grundpreis für Lieferung und Einbau einer Lamellenstore mit eingefassten und profilierten Lamellen…"
+      ],
+      "it": [
+       "Tende a lamelle",
+       "Prezzo di base proporzionale alla superficie per la fornitura e posa di una tenda a pacchetto con lamelle bordate e profilate…"
+      ],
+      "en": [
+       "Slatted blinds",
+       "Base price proportional to the area for the supply and installation of a stacking blind with edged and profiled slats…"
+      ]
+     },
+     "unite": "m²",
+     "min": 114.65,
+     "max": 208.5
+    }
+   ]
+  },
+  {
+   "page": "cfc-232-installations-electriques",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-232-installations-electriques/",
+   "chapitres": [
+    "CFC 232 Électricité"
+   ],
+   "codes_cfc": [
+    "232"
+   ],
+   "regie_qualifie": {
+    "min": 133.5,
+    "max": 165.1
+   },
+   "postes": [
+    {
+     "code": "ELE-LL-0120",
+     "libelle": {
+      "fr": [
+       "Lustrerie, luminaire",
+       "Fourniture et installation d'un hublot ovale robuste à corps en fonte muni d'une grille métallique de protection pour…"
+      ],
+      "de": [
+       "Beleuchtungskörper, Leuchten",
+       "Lieferung und Einbau eines robusten ovalen Bullauges mit Gusskörper, versehen mit einem metallischen Schutzgitter für…"
+      ],
+      "it": [
+       "Lampadari, apparecchi di illuminazione",
+       "Fornitura e installazione di un oblò ovale robusto con corpo in ghisa dotato di una griglia metallica di protezione per…"
+      ],
+      "en": [
+       "Light fittings, luminaires",
+       "Supply and installation of a robust oval porthole with cast-iron body fitted with a metal protective grille for…"
+      ]
+     },
+     "unite": "pce",
+     "min": 213.05,
+     "max": 387.4
+    },
+    {
+     "code": "ELE-EM-0090",
+     "libelle": {
+      "fr": [
+       "Extension de matériel dans appartement existant",
+       "Création d'une ligne d'alimentation pour un bloc de prises multiples posé en encastrement dans un logement existant…"
+      ],
+      "de": [
+       "Erweiterung von Material in bestehender Wohnung",
+       "Erstellung einer Zuleitung für einen Mehrfachsteckdosenblock, unter Putz in einer bestehenden Wohnung eingebaut…"
+      ],
+      "it": [
+       "Estensione di materiale in appartamento esistente",
+       "Creazione di una linea di alimentazione per un blocco di prese multiple posato ad incasso in un’abitazione esistente…"
+      ],
+      "en": [
+       "Extension of material in an existing apartment",
+       "Creation of a supply line for a multiple socket block flush-mounted in an existing dwelling…"
+      ]
+     },
+     "unite": "pce",
+     "min": 236.05,
+     "max": 429.25
+    },
+    {
+     "code": "ELE-IC-0070",
+     "libelle": {
+      "fr": [
+       "Installation courant fort",
+       "Fourniture et pose en encastrement pour l'intérieur d'un socle de prise de sécurité de type douze intégrant une…"
+      ],
+      "de": [
+       "Starkstrominstallation",
+       "Lieferung und Verlegung unter Putz im Innern einer Sicherheitssteckdose Typ zwölf mit integrierter…"
+      ],
+      "it": [
+       "Impianto a corrente forte",
+       "Fornitura e posa ad incasso per l’interno di una presa di sicurezza di tipo dodici integrante una…"
+      ],
+      "en": [
+       "Heavy-current installation",
+       "Supply and flush-mounted laying for the interior of a type twelve safety socket outlet incorporating a…"
+      ]
+     },
+     "unite": "pce",
+     "min": 298.55,
+     "max": 542.85
+    },
+    {
+     "code": "ELE-TE-0070",
+     "libelle": {
+      "fr": [
+       "Tableaux électriques",
+       "Fourniture, pose en saillie et câblage complet d'un coffret de répartition pour logement de quatre à cinq pièces…"
+      ],
+      "de": [
+       "Elektrotableaus",
+       "Lieferung, Aufbau und vollständige Verdrahtung eines Verteilerkastens für eine Wohnung von vier bis fünf Zimmern…"
+      ],
+      "it": [
+       "Quadri elettrici",
+       "Fornitura, posa a vista e cablaggio completo di un quadro di distribuzione per abitazione da quattro a cinque locali…"
+      ],
+      "en": [
+       "Electrical switchboards",
+       "Supply, surface-mounted installation and complete wiring of a distribution board for a dwelling of four to five rooms…"
+      ]
+     },
+     "unite": "pce",
+     "min": 873.05,
+     "max": 1587.65
+    }
+   ]
+  },
+  {
+   "page": "cfc-242-chauffage-production-chaleur",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-242-chauffage-production-chaleur/",
+   "chapitres": [
+    "CFC 242 Chauffage et ventilation"
+   ],
+   "codes_cfc": [
+    "242"
+   ],
+   "regie_qualifie": {
+    "min": 115.9,
+    "max": 143.35
+   },
+   "postes": [
+    {
+     "code": "CHV-PC-0240",
+     "libelle": {
+      "fr": [
+       "Production de chaleur",
+       "Fourniture et montage sur la chaudière d'un module hydraulique et de régulation précâblé pour une puissance de…"
+      ],
+      "de": [
+       "Wärmeerzeugung",
+       "Lieferung und Montage eines vorverkabelten Hydraulik- und Regelmoduls am Heizkessel für eine Leistung von…"
+      ],
+      "it": [
+       "Produzione di calore",
+       "Fornitura e montaggio sulla caldaia di un modulo idraulico e di regolazione precablato per una potenza di…"
+      ],
+      "en": [
+       "Heat generation",
+       "Supply and fitting on the boiler of a pre-wired hydraulic and control module for an output of…"
+      ]
+     },
+     "unite": "pce",
+     "min": 7177.45,
+     "max": 13052.0
+    },
+    {
+     "code": "CHV-CA-0410",
+     "libelle": {
+      "fr": [
+       "Conduites et accessoires",
+       "Fourniture et pose d'une vanne manuelle de radiateur droite comme d'équerre, à réglage double d'un diamètre de…"
+      ],
+      "de": [
+       "Leitungen und Zubehör",
+       "Lieferung und Einbau eines manuellen Heizkörperventils, gerade oder Eck, mit Doppelregulierung, Durchmesser von…"
+      ],
+      "it": [
+       "Condotte e accessori",
+       "Fornitura e posa di una valvola manuale per radiatore diritta o a squadra, a regolazione doppia di un diametro di…"
+      ],
+      "en": [
+       "Pipes and accessories",
+       "Supply and fitting of a manual radiator valve, straight or angle, with double adjustment, with a diameter of…"
+      ]
+     },
+     "unite": "pce",
+     "min": 132.15,
+     "max": 240.35
+    },
+    {
+     "code": "CHV-IS-0110",
+     "libelle": {
+      "fr": [
+       "Isolation de conduites",
+       "Calorifugeage complet de conduite par coquilles de fibres minérales de trente millimètres d'épaisseur revêtues d'une…"
+      ],
+      "de": [
+       "Dämmung von Leitungen",
+       "Vollständige Wärmedämmung der Leitung mit Schalen aus Mineralfasern von dreissig Millimetern Dicke, überzogen mit einer…"
+      ],
+      "it": [
+       "Isolamento di condotte",
+       "Coibentazione completa di condotta con gusci di fibre minerali di trenta millimetri di spessore rivestiti con un…"
+      ],
+      "en": [
+       "Insulation of pipework",
+       "Complete thermal insulation of pipe with shells of mineral fibre thirty millimetres thick, covered with a…"
+      ]
+     },
+     "unite": "ml",
+     "min": 31.85,
+     "max": 57.95
+    },
+    {
+     "code": "CHV-VB-0160",
+     "libelle": {
+      "fr": [
+       "Ventilation de bains, toilettes d'immeuble",
+       "Fourniture et pose d'une extraction mécanique individuelle pour un local sanitaire comprenant le ventilateur monophasé…"
+      ],
+      "de": [
+       "Lüftung von Bädern, Gebäudetoiletten",
+       "Lieferung und Montage einer individuellen mechanischen Abluft für einen Sanitärraum mit Einphasen-Ventilator…"
+      ],
+      "it": [
+       "Ventilazione di bagni, servizi igienici di stabile",
+       "Fornitura e posa di un’estrazione meccanica individuale per un locale sanitario comprendente il ventilatore monofase…"
+      ],
+      "en": [
+       "Ventilation of bathrooms, building toilets",
+       "Supply and fitting of an individual mechanical extraction for a sanitary room comprising the single-phase fan…"
+      ]
+     },
+     "unite": "pce",
+     "min": 935.65,
+     "max": 1701.45
+    }
+   ]
+  },
+  {
+   "page": "cfc-251-installations-sanitaires",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-251-installations-sanitaires/",
+   "chapitres": [
+    "CFC 251 Installations sanitaires"
+   ],
+   "codes_cfc": [
+    "251"
+   ],
+   "regie_qualifie": {
+    "min": 112.1,
+    "max": 138.65
+   },
+   "postes": [
+    {
+     "code": "SAN-RB-0220",
+     "libelle": {
+      "fr": [
+       "Robinetterie",
+       "Robinet d'arrosage chromé avec volant et dispositif antiretour, diamètre un pouce"
+      ],
+      "de": [
+       "Armaturen",
+       "Verchromter Gartenwasserhahn mit Handrad und Rückflussverhinderer, Durchmesser ein Zoll"
+      ],
+      "it": [
+       "Rubinetteria",
+       "Rubinetto da giardino cromato con volantino e dispositivo antiritorno, diametro un pollice"
+      ],
+      "en": [
+       "Taps and fittings",
+       "Chromed garden tap with handwheel and non-return device, diameter one inch"
+      ]
+     },
+     "unite": "pce",
+     "min": 263.85,
+     "max": 479.85
+    },
+    {
+     "code": "SAN-LB-0120",
+     "libelle": {
+      "fr": [
+       "Lavabos, bidets",
+       "Armoire de toilette de tôle, largeur soixante-une centimètres, hauteur soixante-huit virgule cinq centimètres…"
+      ],
+      "de": [
+       "Waschbecken, Bidets",
+       "Spiegelschrank aus Blech, Breite einundsechzig Zentimeter, Höhe achtundsechzig Komma fünf Zentimeter…"
+      ],
+      "it": [
+       "Lavabi, bidet",
+       "Armadietto da bagno in lamiera, larghezza sessantuno centimetri, altezza sessantotto virgola cinque centimetri…"
+      ],
+      "en": [
+       "Washbasins, bidets",
+       "Sheet-metal bathroom cabinet, width sixty-one centimetres, height sixty-eight point five centimetres…"
+      ]
+     },
+     "unite": "pce",
+     "min": 431.3,
+     "max": 784.3
+    },
+    {
+     "code": "SAN-IS-0210",
+     "libelle": {
+      "fr": [
+       "Isolation des tuyauteries",
+       "Coquilles de matière inorganique brute, pose visible avec doublage en manteau polychlorure de vinyle, épaisseur trente…"
+      ],
+      "de": [
+       "Dämmung der Rohrleitungen",
+       "Schalen aus roher anorganischer Masse, sichtbare Verlegung mit Mantelverkleidung aus Polyvinylchlorid, Dicke dreissig…"
+      ],
+      "it": [
+       "Isolamento delle tubazioni",
+       "Gusci di materia inorganica grezza, posa a vista con rivestimento a mantello in polivinilcloruro, spessore trenta…"
+      ],
+      "en": [
+       "Insulation of piping",
+       "Shells of raw inorganic material, visible installation with polyvinyl chloride jacket lining, thickness thirty…"
+      ]
+     },
+     "unite": "ml",
+     "min": 35.15,
+     "max": 63.9
+    },
+    {
+     "code": "SAN-BD-0140",
+     "libelle": {
+      "fr": [
+       "Bains, douches",
+       "Tringle de douche, longueur de septante-cinq à cent vingt-cinq centimètres, modèle courant, tarif plafond"
+      ],
+      "de": [
+       "Bäder, Duschen",
+       "Duschstange, Länge von fünfundsiebzig bis hundertfünfundzwanzig Zentimetern, gängiges Modell, Höchsttarif"
+      ],
+      "it": [
+       "Bagni, docce",
+       "Asta doccia, lunghezza da settantacinque a centoventicinque centimetri, modello corrente, tariffa massima"
+      ],
+      "en": [
+       "Baths, showers",
+       "Shower rail, length of seventy-five to one hundred and twenty-five centimetres, standard model, ceiling rate"
+      ]
+     },
+     "unite": "pce",
+     "min": 296.85,
+     "max": 539.85
+    }
+   ]
+  },
+  {
+   "page": "cfc-271-platrerie-cloisons",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-271-platrerie-cloisons/",
+   "chapitres": [
+    "CFC 271 Plâtrerie et cloisons"
+   ],
+   "codes_cfc": [
+    "271"
+   ],
+   "regie_qualifie": {
+    "min": 95.45,
+    "max": 118.05
+   },
+   "postes": [
+    {
+     "code": "PLA-SS-0620",
+     "libelle": {
+      "fr": [
+       "Soubassement, socles et plinthes",
+       "Plinthe en acier inoxydable, douze centimètres de largeur, montée sur isolation en polystyrène extrudé de vingt…"
+      ],
+      "de": [
+       "Sockel, Fussleisten und Sockelleisten",
+       "Sockelleiste aus rostfreiem Stahl, zwölf Zentimeter breit, montiert auf Dämmung aus extrudiertem Polystyrol von zwanzig…"
+      ],
+      "it": [
+       "Zoccolature, basamenti e battiscopa",
+       "Zoccolino in acciaio inossidabile, dodici centimetri di larghezza, montato su isolamento in polistirene estruso di venti…"
+      ],
+      "en": [
+       "Plinths, bases and skirting boards",
+       "Stainless steel skirting, twelve centimetres wide, mounted on extruded polystyrene insulation of twenty…"
+      ]
+     },
+     "unite": "ml",
+     "min": 94.65,
+     "max": 172.15
+    },
+    {
+     "code": "PLA-CL-0370",
+     "libelle": {
+      "fr": [
+       "Cloisons massives, doublages",
+       "Montage et fourniture de doublage à base de blocs de plâtre à isolant collé en polystyrène expansé hydrofuge, carreau…"
+      ],
+      "de": [
+       "Massive Trennwände, Vorsatzschalen",
+       "Montage und Lieferung einer Vorsatzschale aus Gipsblöcken mit aufgeklebter Dämmung aus hydrophobem expandiertem Polystyrol, Platte…"
+      ],
+      "it": [
+       "Pareti divisorie massicce, controfodere",
+       "Montaggio e fornitura di controfodera a base di blocchi di gesso con isolante incollato in polistirene espanso idrofugo, piastrella…"
+      ],
+      "en": [
+       "Solid partitions, linings",
+       "Erection and supply of lining based on plaster blocks with bonded insulation in water-repellent expanded polystyrene, tile…"
+      ]
+     },
+     "unite": "m²",
+     "min": 98.55,
+     "max": 179.2
+    },
+    {
+     "code": "PLA-IS-0280",
+     "libelle": {
+      "fr": [
+       "Isolation intérieure",
+       "Pose et fourniture de panneaux en fibres de verre isolante au plafond, incluant fixation mécanique, épaisseur cinquante…"
+      ],
+      "de": [
+       "Innendämmung",
+       "Lieferung und Einbau von Dämmplatten aus Glasfasern an der Decke, einschliesslich mechanischer Befestigung, Dicke fünfzig…"
+      ],
+      "it": [
+       "Isolamento interno",
+       "Fornitura e posa di pannelli in fibra di vetro isolante a soffitto, compreso il fissaggio meccanico, spessore cinquanta…"
+      ],
+      "en": [
+       "Internal insulation",
+       "Supply and installation of insulating glass fibre boards on the ceiling, including mechanical fixing, thickness fifty…"
+      ]
+     },
+     "unite": "m²",
+     "min": 32.7,
+     "max": 59.45
+    },
+    {
+     "code": "PLA-EE-0320",
+     "libelle": {
+      "fr": [
+       "Encadrements et embrasures de fenêtres",
+       "Pose et fourniture de cadres de fenêtre réalisés en béton fibré, encadrement en saillie, avec battue ainsi qu'isolation…"
+      ],
+      "de": [
+       "Fensterumrahmungen und Fensterleibungen",
+       "Lieferung und Einbau von Fensterrahmen aus Faserbeton, vorstehende Umrahmung, mit Anschlag sowie Dämmung…"
+      ],
+      "it": [
+       "Cornici e spalle delle finestre",
+       "Fornitura e posa di telai di finestra realizzati in calcestruzzo fibrorinforzato, cornice sporgente, con battuta e isolamento…"
+      ],
+      "en": [
+       "Window frames and reveals",
+       "Supply and installation of window frames made of fibre-reinforced concrete, projecting surround, with rebate as well as insulation…"
+      ]
+     },
+     "unite": "ml",
+     "min": 198.6,
+     "max": 361.15
+    }
+   ]
+  },
+  {
+   "page": "cfc-272-construction-metallique-serrurerie",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-272-construction-metallique-serrurerie/",
+   "chapitres": [
+    "CFC 272 Construction métallique"
+   ],
+   "codes_cfc": [
+    "272"
+   ],
+   "regie_qualifie": {
+    "min": 105.1,
+    "max": 129.95
+   },
+   "postes": [
+    {
+     "code": "CME-FA-0800",
+     "libelle": {
+      "fr": [
+       "Fenêtres alu",
+       "Ensemble de fenêtre en trois parties, composé de deux montants, de deux vantaux à la française et d'un vantail à la…"
+      ],
+      "de": [
+       "Alufenster",
+       "Dreiteilige Fenstereinheit, bestehend aus zwei Pfosten, zwei Drehflügeln und einem…"
+      ],
+      "it": [
+       "Finestre in alluminio",
+       "Insieme di finestra in tre parti, composto da due montanti, due ante a battente e un’anta a…"
+      ],
+      "en": [
+       "Aluminium windows",
+       "Three-part window assembly, made up of two posts, two casements and one…"
+      ]
+     },
+     "unite": "pce",
+     "min": 3069.45,
+     "max": 5581.65
+    },
+    {
+     "code": "CME-FE-0230",
+     "libelle": {
+      "fr": [
+       "Fenêtres acier",
+       "Fenêtre à deux vantaux, dont un vantail à la française et un grand vantail réservé uniquement au nettoyage, conforme au…"
+      ],
+      "de": [
+       "Stahlfenster",
+       "Zweiflügeliges Fenster, davon ein Drehflügel und ein grosser, ausschliesslich der Reinigung vorbehaltener Flügel, gemäss…"
+      ],
+      "it": [
+       "Finestre in acciaio",
+       "Finestra a due ante, di cui un’anta a battente e una grande anta riservata unicamente alla pulizia, conforme alla…"
+      ],
+      "en": [
+       "Steel windows",
+       "Two-casement window, one of which is a hinged casement and a large casement reserved solely for cleaning, in accordance with the…"
+      ]
+     },
+     "unite": "pce",
+     "min": 3945.65,
+     "max": 7175.05
+    },
+    {
+     "code": "CME-VS-0070",
+     "libelle": {
+      "fr": [
+       "Vitrages simples, acier",
+       "Vitrage simple sur cadre fixe seul, dépourvu de traverses et de croisillons, vitre fixée directement sur le cadre…"
+      ],
+      "de": [
+       "Einfachverglasungen, Stahl",
+       "Einfachverglasung allein auf festem Rahmen, ohne Querleisten und Sprossen, Glas direkt auf dem Rahmen befestigt…"
+      ],
+      "it": [
+       "Vetrate semplici, acciaio",
+       "Vetrata semplice su solo telaio fisso, priva di traverse e di crociere, vetro fissato direttamente sul telaio…"
+      ],
+      "en": [
+       "Single glazing, steel",
+       "Single glazing on fixed frame only, without transoms and glazing bars, glass fixed directly on the frame…"
+      ]
+     },
+     "unite": "pce",
+     "min": 1144.55,
+     "max": 2081.3
+    },
+    {
+     "code": "CME-BP-0900",
+     "libelle": {
+      "fr": [
+       "Barrières et portails",
+       "Portail à deux vantaux de largeur un mètre cinquante, montants d'une section de trente sur trente millimètres, deux…"
+      ],
+      "de": [
+       "Absperrungen und Tore",
+       "Zweiflügeliges Tor mit einer Breite von einem Meter fünfzig, Pfosten mit einem Querschnitt von dreissig auf dreissig Millimetern, zwei…"
+      ],
+      "it": [
+       "Recinzioni e portoni",
+       "Portone a due ante di larghezza un metro e cinquanta, montanti di sezione trenta per trenta millimetri, due…"
+      ],
+      "en": [
+       "Fences and gates",
+       "Double-leaf gate of one metre fifty width, posts of a section of thirty by thirty millimetres, two…"
+      ]
+     },
+     "unite": "pce",
+     "min": 2432.0,
+     "max": 4422.55
+    }
+   ]
+  },
+  {
+   "page": "cfc-273-menuiserie-interieure",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-273-menuiserie-interieure/",
+   "chapitres": [
+    "CFC 221 Fenêtres et menuiserie"
+   ],
+   "codes_cfc": [
+    "221"
+   ],
+   "regie_qualifie": {
+    "min": 104.9,
+    "max": 129.7
+   },
+   "postes": [
+    {
+     "code": "MEN-PO-0020",
+     "libelle": {
+      "fr": [
+       "Portes",
+       "Porte pleine sur huisserie applique de section huitante sur trente-deux millimètres à mettre en peinture, avec…"
+      ],
+      "de": [
+       "Türen",
+       "Volle Tür auf Aufsatzzarge mit Querschnitt von achtzig auf zweiunddreissig Millimetern, zu streichen, mit…"
+      ],
+      "it": [
+       "Porte",
+       "Porta piena su controtelaio applicato di sezione ottanta per trentadue millimetri da verniciare, con…"
+      ],
+      "en": [
+       "Doors",
+       "Solid door on surface-mounted frame of section eighty by thirty-two millimetres to be painted, with…"
+      ]
+     },
+     "unite": "pce",
+     "min": 575.65,
+     "max": 1046.8
+    },
+    {
+     "code": "MEN-AR-0080",
+     "libelle": {
+      "fr": [
+       "Armoires",
+       "Façade d'armoire unie au-dessus de cadre à deux battants, type en panneau de fibres de moyenne densité doublée côté…"
+      ],
+      "de": [
+       "Schränke",
+       "Glatte Schrankfront über Rahmen mit zwei Türflügeln, Typ aus mitteldichter Faserplatte, beschichtet auf der…"
+      ],
+      "it": [
+       "Armadi",
+       "Facciata di armadio liscia sopra telaio a due ante, tipo in pannello di fibre a media densità rivestita sul lato…"
+      ],
+      "en": [
+       "Cupboards",
+       "Plain cupboard front above a two-door frame, type in medium-density fibreboard lined on the side…"
+      ]
+     },
+     "unite": "m²",
+     "min": 231.5,
+     "max": 420.95
+    },
+    {
+     "code": "MEN-PL-0040",
+     "libelle": {
+      "fr": [
+       "Plinthes et listes",
+       "Plinthe non tablettée allant jusqu'à seize millimètres d'épaisseur, posée au-dessus de murs, tampons compris, de sept à…"
+      ],
+      "de": [
+       "Sockelleisten und Leisten",
+       "Nicht abgedeckte Sockelleiste bis zu sechzehn Millimetern Dicke, über Wänden verlegt, Dübel inbegriffen, von sieben bis…"
+      ],
+      "it": [
+       "Battiscopa e listelli",
+       "Zoccolino non rivestito fino a sedici millimetri di spessore, posato sopra i muri, tasselli compresi, da sette a…"
+      ],
+      "en": [
+       "Skirting boards and trims",
+       "Skirting without capping up to sixteen millimetres thick, laid above walls, plugs included, from seven to…"
+      ]
+     },
+     "unite": "ml",
+     "min": 24.45,
+     "max": 44.4
+    },
+    {
+     "code": "MEN-BS-0020",
+     "libelle": {
+      "fr": [
+       "Boiseries assemblées",
+       "Boiserie lisse sans bordage, aggloméré de dix-neuf millimètres, une face visible, chêne plaqué"
+      ],
+      "de": [
+       "Zusammengesetzte Holzvertäfelungen",
+       "Glatte Holzverkleidung ohne Brettschalung, Spanplatte von neunzehn Millimetern, eine Sichtseite, Eiche furniert"
+      ],
+      "it": [
+       "Rivestimenti in legno assemblati",
+       "Rivestimento in legno liscio senza tavolato, truciolare da diciannove millimetri, una faccia a vista, rovere impiallacciato"
+      ],
+      "en": [
+       "Assembled wood panelling",
+       "Smooth wood panelling without boarding, nineteen-millimetre chipboard, one visible face, oak veneer"
+      ]
+     },
+     "unite": "m²",
+     "min": 387.55,
+     "max": 704.75
+    }
+   ]
+  },
+  {
+   "page": "cfc-281-revetements-sols-carrelage-parquet",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-281-revetements-sols-carrelage-parquet/",
+   "chapitres": [
+    "CFC 281 Carrelages et faïence",
+    "CFC 281 Parquets",
+    "CFC 281 Revêtements de sols"
+   ],
+   "codes_cfc": [
+    "281"
+   ],
+   "regie_qualifie": {
+    "min": 91.75,
+    "max": 135.75
+   },
+   "postes": [
+    {
+     "code": "CAR-PR-0280",
+     "libelle": {
+      "fr": [
+       "Travaux préparatoires au métré",
+       "Traitement de protection hydrofuge et oléofuge par imprégnation pénétrante sur revêtements en grès, pierres naturelles…"
+      ],
+      "de": [
+       "Vorbereitende Arbeiten für die Ausmessung",
+       "Schutzbehandlung wasser- und ölabweisend durch Tiefenimprägnierung auf Belägen aus Steinzeug, Natursteinen…"
+      ],
+      "it": [
+       "Lavori preparatori al computo metrico",
+       "Trattamento di protezione idrorepellente e oleorepellente per impregnazione penetrante su rivestimenti in gres, pietre naturali…"
+      ],
+      "en": [
+       "Preparatory work for measurement",
+       "Water- and oil-repellent protective treatment by penetrating impregnation on coverings in stoneware, natural stone…"
+      ]
+     },
+     "unite": "m²",
+     "min": 37.55,
+     "max": 68.3
+    },
+    {
+     "code": "CAR-PL-0070",
+     "libelle": {
+      "fr": [
+       "Plinthes",
+       "Pose droite au moyen d'une colle pour plinthe de pierre naturelle d'une hauteur inférieure ou égale à dix centimètres…"
+      ],
+      "de": [
+       "Sockelleisten",
+       "Gerade Verlegung mit Kleber einer Sockelleiste aus Naturstein mit einer Höhe von höchstens zehn Zentimetern…"
+      ],
+      "it": [
+       "Battiscopa",
+       "Posa diritta con collante di zoccolino in pietra naturale di un’altezza inferiore o uguale a dieci centimetri…"
+      ],
+      "en": [
+       "Skirting boards",
+       "Straight laying with adhesive of a natural stone skirting with a height less than or equal to ten centimetres…"
+      ]
+     },
+     "unite": "ml",
+     "min": 19.95,
+     "max": 36.3
+    },
+    {
+     "code": "PAR-LA-0460",
+     "libelle": {
+      "fr": [
+       "Lames",
+       "Fourniture et pose collée de parquet contrecollé à parement de chêne sur support multiplis en lames droites d'une…"
+      ],
+      "de": [
+       "Bretter",
+       "Lieferung und geklebte Verlegung von Mehrschichtparkett mit Eichendeckschicht auf Sperrholzträger in geraden Dielen von…"
+      ],
+      "it": [
+       "Tavole",
+       "Fornitura e posa incollata di parquet multistrato con strato nobile in rovere su supporto multistrato in listoni diritti di…"
+      ],
+      "en": [
+       "Boards",
+       "Supply and glued laying of engineered parquet with oak facing on a plywood base in straight boards of…"
+      ]
+     },
+     "unite": "m²",
+     "min": 193.05,
+     "max": 351.05
+    },
+    {
+     "code": "PAR-MB-0040",
+     "libelle": {
+      "fr": [
+       "Mosaïque en bois",
+       "Fourniture et pose collée sans joints au-dessus de chape en ciment talochée finement d'un parquet mosaïque en chêne…"
+      ],
+      "de": [
+       "Holzmosaik",
+       "Lieferung und fugenlose geklebte Verlegung auf fein geriebenem Zementunterlagsboden von Mosaikparkett aus Eiche…"
+      ],
+      "it": [
+       "Mosaico di legno",
+       "Fornitura e posa incollata senza giunti sopra massetto in cemento frattazzato finemente di un parquet a mosaico in rovere…"
+      ],
+      "en": [
+       "Wood mosaic",
+       "Supply and jointless glued laying over finely float-finished cement screed of an oak mosaic parquet…"
+      ]
+     },
+     "unite": "m²",
+     "min": 83.95,
+     "max": 152.65
+    },
+    {
+     "code": "SOL-DS-0310",
+     "libelle": {
+      "fr": [
+       "Dallages spéciaux",
+       "Exécution sur support de béton sain d'une chape monolithique d'usure de deuxième classe d'une épaisseur de vingt-cinq à…"
+      ],
+      "de": [
+       "Spezialplattenbeläge",
+       "Ausführung auf gesundem Betonuntergrund eines monolithischen Nutzestrichs der zweiten Klasse mit einer Dicke von fünfundzwanzig bis…"
+      ],
+      "it": [
+       "Pavimentazioni speciali",
+       "Esecuzione su supporto di calcestruzzo sano di un massetto monolitico d’usura di seconda classe di uno spessore da venticinque a…"
+      ],
+      "en": [
+       "Special paving",
+       "Carrying out on a sound concrete substrate a monolithic wearing screed of the second class with a thickness of twenty-five to…"
+      ]
+     },
+     "unite": "m²",
+     "min": 52.2,
+     "max": 94.95
+    },
+    {
+     "code": "SOL-LS-0030",
+     "libelle": {
+      "fr": [
+       "Linoléums et sols synthétiques",
+       "Fourniture et pose collée de revêtement du sol en linoléum naturel à décor marbré en lés de deux cents centimètres de…"
+      ],
+      "de": [
+       "Linoleum- und Kunststoffbeläge",
+       "Lieferung und geklebte Verlegung eines Bodenbelags aus Naturlinoleum mit marmoriertem Dekor in Bahnen von zweihundert Zentimetern…"
+      ],
+      "it": [
+       "Linoleum e pavimenti sintetici",
+       "Fornitura e posa incollata di rivestimento di pavimento in linoleum naturale con decoro marmorizzato in teli di duecento centimetri di…"
+      ],
+      "en": [
+       "Linoleum and synthetic floors",
+       "Supply and glued laying of natural linoleum floor covering with marbled decor in rolls of two hundred centimetres of…"
+      ]
+     },
+     "unite": "m²",
+     "min": 74.45,
+     "max": 135.4
+    }
+   ]
+  },
+  {
+   "page": "cfc-282-revetements-parois-faience",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-282-revetements-parois-faience/",
+   "chapitres": [
+    "CFC 281 Carrelages et faïence"
+   ],
+   "codes_cfc": [
+    "281"
+   ],
+   "regie_qualifie": {
+    "min": 91.75,
+    "max": 113.45
+   },
+   "postes": [
+    {
+     "code": "CAR-PR-0280",
+     "libelle": {
+      "fr": [
+       "Travaux préparatoires au métré",
+       "Traitement de protection hydrofuge et oléofuge par imprégnation pénétrante sur revêtements en grès, pierres naturelles…"
+      ],
+      "de": [
+       "Vorbereitende Arbeiten für die Ausmessung",
+       "Schutzbehandlung wasser- und ölabweisend durch Tiefenimprägnierung auf Belägen aus Steinzeug, Natursteinen…"
+      ],
+      "it": [
+       "Lavori preparatori al computo metrico",
+       "Trattamento di protezione idrorepellente e oleorepellente per impregnazione penetrante su rivestimenti in gres, pietre naturali…"
+      ],
+      "en": [
+       "Preparatory work for measurement",
+       "Water- and oil-repellent protective treatment by penetrating impregnation on coverings in stoneware, natural stone…"
+      ]
+     },
+     "unite": "m²",
+     "min": 37.55,
+     "max": 68.3
+    },
+    {
+     "code": "CAR-PL-0070",
+     "libelle": {
+      "fr": [
+       "Plinthes",
+       "Pose droite au moyen d'une colle pour plinthe de pierre naturelle d'une hauteur inférieure ou égale à dix centimètres…"
+      ],
+      "de": [
+       "Sockelleisten",
+       "Gerade Verlegung mit Kleber einer Sockelleiste aus Naturstein mit einer Höhe von höchstens zehn Zentimetern…"
+      ],
+      "it": [
+       "Battiscopa",
+       "Posa diritta con collante di zoccolino in pietra naturale di un’altezza inferiore o uguale a dieci centimetri…"
+      ],
+      "en": [
+       "Skirting boards",
+       "Straight laying with adhesive of a natural stone skirting with a height less than or equal to ten centimetres…"
+      ]
+     },
+     "unite": "ml",
+     "min": 19.95,
+     "max": 36.3
+    },
+    {
+     "code": "CAR-DV-0190",
+     "libelle": {
+      "fr": [
+       "Travaux divers",
+       "Construction et montage du tablier d'habillage de la face transversale d'une baignoire sur une largeur de septante…"
+      ],
+      "de": [
+       "Verschiedene Arbeiten",
+       "Bau und Montage der Verkleidungsschürze der Querseite einer Badewanne auf einer Breite von siebzig…"
+      ],
+      "it": [
+       "Lavori diversi",
+       "Costruzione e montaggio del grembiule di rivestimento del lato trasversale di una vasca da bagno su una larghezza di settanta…"
+      ],
+      "en": [
+       "Miscellaneous work",
+       "Construction and fitting of the apron panelling of the transverse side of a bath over a width of seventy…"
+      ]
+     },
+     "unite": "pce",
+     "min": 129.7,
+     "max": 235.8
+    },
+    {
+     "code": "CAR-ME-0010",
+     "libelle": {
+      "fr": [
+       "Marches d'escaliers",
+       "Pose collée d'une marche droite d'escalier et de sa contremarche en carreaux de céramique de trente centimètres par…"
+      ],
+      "de": [
+       "Treppenstufen",
+       "Geklebte Verlegung einer geraden Treppenstufe und ihrer Setzstufe aus Keramikplatten von dreissig Zentimetern auf…"
+      ],
+      "it": [
+       "Gradini delle scale",
+       "Posa incollata di un gradino diritto di scala e della sua alzata in piastrelle di ceramica di trenta centimetri per…"
+      ],
+      "en": [
+       "Stair treads",
+       "Glued laying of a straight stair tread and its riser in ceramic tiles of thirty centimetres by…"
+      ]
+     },
+     "unite": "ml",
+     "min": 80.5,
+     "max": 146.4
+    }
+   ]
+  },
+  {
+   "page": "cfc-285-peinture",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-285-peinture/",
+   "chapitres": [
+    "CFC 285 Peinture"
+   ],
+   "codes_cfc": [
+    "285"
+   ],
+   "regie_qualifie": {
+    "min": 97.7,
+    "max": 120.8
+   },
+   "postes": [
+    {
+     "code": "PNT-PD-0650",
+     "libelle": {
+      "fr": [
+       "Peinture dispersion",
+       "Murs plâtre, dispersion en deux couches"
+      ],
+      "de": [
+       "Dispersionsfarbe",
+       "Gipswände, Dispersionsfarbe in zwei Schichten"
+      ],
+      "it": [
+       "Pittura a dispersione",
+       "Muri in gesso, dispersione in due strati"
+      ],
+      "en": [
+       "Dispersion paint",
+       "Plaster walls, dispersion in two coats"
+      ]
+     },
+     "unite": "m²",
+     "min": 21.85,
+     "max": 39.75
+    },
+    {
+     "code": "PNT-PS-0460",
+     "libelle": {
+      "fr": [
+       "Peinture au silicone",
+       "Murs en béton, peinture opaque au silicone en deux passages, à l'extérieur"
+      ],
+      "de": [
+       "Silikonfarbe",
+       "Betonwände, deckende Silikonfarbe in zwei Anstrichen, aussen"
+      ],
+      "it": [
+       "Pittura al silicone",
+       "Muri in calcestruzzo, pittura opaca al silicone in due mani, all’esterno"
+      ],
+      "en": [
+       "Silicone paint",
+       "Concrete walls, opaque silicone paint in two coats, externally"
+      ]
+     },
+     "unite": "m²",
+     "min": 23.25,
+     "max": 42.25
+    },
+    {
+     "code": "PNT-PM-0350",
+     "libelle": {
+      "fr": [
+       "Peinture mate au solvant",
+       "Mur en crépi à grain de deux à trois millimètres, un passage de peinture au solvant à finition mate"
+      ],
+      "de": [
+       "Matte Lösungsmittelfarbe",
+       "Wand mit Putz in Körnung von zwei bis drei Millimetern, ein Anstrich mit Lösungsmittelfarbe in matter Ausführung"
+      ],
+      "it": [
+       "Pittura opaca a solvente",
+       "Muro intonacato a grana da due a tre millimetri, una mano di pittura a solvente con finitura opaca"
+      ],
+      "en": [
+       "Matt solvent-based paint",
+       "Rendered wall with a grain of two to three millimetres, one coat of solvent-based paint with matt finish"
+      ]
+     },
+     "unite": "m²",
+     "min": 18.4,
+     "max": 33.4
+    },
+    {
+     "code": "PNT-GV-0510",
+     "libelle": {
+      "fr": [
+       "Glacis et vernis",
+       "Boiseries, vernis nitrocellulosique au pistolet en deux passes"
+      ],
+      "de": [
+       "Lasuren und Lacke",
+       "Holzverkleidungen, Nitrozelluloselack im Spritzverfahren in zwei Gängen"
+      ],
+      "it": [
+       "Velature e vernici",
+       "Rivestimenti in legno, vernice nitrocellulosica a spruzzo in due passate"
+      ],
+      "en": [
+       "Glazes and varnishes",
+       "Wood panelling, nitrocellulose varnish sprayed in two coats"
+      ]
+     },
+     "unite": "m²",
+     "min": 32.4,
+     "max": 58.95
+    }
+   ]
+  },
+  {
+   "page": "cfc-287-nettoyage-fin-chantier",
+   "url": "https://art-construction.ch/outils/studio-devis-suisse/cfc-287-nettoyage-fin-chantier/",
+   "chapitres": [
+    "CFC 287 Nettoyage de chantier"
+   ],
+   "codes_cfc": [
+    "287"
+   ],
+   "regie_qualifie": {
+    "min": 87.35,
+    "max": 108
+   },
+   "postes": [
+    {
+     "code": "NET-NS-0300",
+     "libelle": {
+      "fr": [
+       "Nettoyage des sols",
+       "Klinker ou carreau en terre cuite brute, balayage, nettoyage à la brosse dure et aspiration"
+      ],
+      "de": [
+       "Reinigung der Böden",
+       "Klinker oder Platte aus roher Terrakotta, Kehren, Reinigung mit harter Bürste und Absaugen"
+      ],
+      "it": [
+       "Pulizia dei pavimenti",
+       "Klinker o piastrella in cotto grezzo, spazzatura, pulizia con spazzola dura e aspirazione"
+      ],
+      "en": [
+       "Cleaning of floors",
+       "Clinker or raw terracotta tile, sweeping, cleaning with a hard brush and vacuuming"
+      ]
+     },
+     "unite": "m²",
+     "min": 4.2,
+     "max": 7.6
+    },
+    {
+     "code": "NET-NF-0040",
+     "libelle": {
+      "fr": [
+       "Nettoyage des fenêtres",
+       "Fenêtre à vitrage isolant ou simple, cadres nettoyés de tous côtés, verres nettoyés des deux côtés, cadre métallique…"
+      ],
+      "de": [
+       "Reinigung der Fenster",
+       "Fenster mit Isolier- oder Einfachverglasung, Rahmen auf allen Seiten gereinigt, Gläser beidseitig gereinigt, Metallrahmen…"
+      ],
+      "it": [
+       "Pulizia delle finestre",
+       "Finestra a vetro isolante o semplice, telai puliti su tutti i lati, vetri puliti sui due lati, telaio metallico…"
+      ],
+      "en": [
+       "Cleaning of windows",
+       "Insulating or single-glazed window, frames cleaned on all sides, glass cleaned on both sides, metal frame…"
+      ]
+     },
+     "unite": "m²",
+     "min": 12.75,
+     "max": 23.2
+    },
+    {
+     "code": "NET-NA-0080",
+     "libelle": {
+      "fr": [
+       "Nettoyage des appareils sanitaires",
+       "Nettoyage d'appareil sanitaire, robinetterie et garnitures comprises, cuvette de toilettes ou toilettes de type turc"
+      ],
+      "de": [
+       "Reinigung der Sanitärapparate",
+       "Reinigung eines Sanitärapparats, Armaturen und Garnituren inbegriffen, WC-Schüssel oder Stehklosett"
+      ],
+      "it": [
+       "Pulizia degli apparecchi sanitari",
+       "Pulizia di apparecchio sanitario, rubinetteria e guarnizioni comprese, tazza del water o water alla turca"
+      ],
+      "en": [
+       "Cleaning of sanitary appliances",
+       "Cleaning of sanitary appliance, taps and fittings included, toilet bowl or Turkish-style toilet"
+      ]
+     },
+     "unite": "pce",
+     "min": 12.45,
+     "max": 22.65
+    },
+    {
+     "code": "NET-NC-0030",
+     "libelle": {
+      "fr": [
+       "Nettoyage des escaliers",
+       "Marche et contremarche, plinthes comprises, dimension jusqu'à cent cinquante centimètres, lino ou polychlorure de…"
+      ],
+      "de": [
+       "Reinigung der Treppen",
+       "Stufe und Setzstufe, Sockelleisten inbegriffen, Abmessung bis zu einhundertfünfzig Zentimetern, Linoleum oder Polyvinylchlorid…"
+      ],
+      "it": [
+       "Pulizia delle scale",
+       "Pedata e alzata, zoccolini compresi, dimensione fino a centocinquanta centimetri, linoleum o polivinilcloruro…"
+      ],
+      "en": [
+       "Cleaning of stairs",
+       "Tread and riser, skirting boards included, dimension up to one hundred and fifty centimetres, lino or polyvinyl chloride…"
+      ]
+     },
+     "unite": "m²",
+     "min": 4.0,
+     "max": 7.25
+    }
+   ]
+  }
+ ]
+}

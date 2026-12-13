@@ -1,0 +1,92 @@
+{
+ "contrats": {
+  "reforme": {
+   "date": "2026-01-01",
+   "jours_avis": 60
+  },
+  "sia": {
+   "denonciation_ans": 2,
+   "prescription_ans": 5,
+   "prescription_dissimule_ans": 10,
+   "retenue": {
+    "taux": 10,
+    "seuil": 500000,
+    "taux_haut": 5,
+    "minimum": 50000,
+    "plafond": 2000000
+   },
+   "caution": {
+    "taux": 10,
+    "seuil": 300000,
+    "taux_haut": 5,
+    "minimum": 30000,
+    "plafond": 2000000
+   },
+   "paiement_jours": 30,
+   "regie_retour_jours": 7,
+   "regie_divergences_mois": 1
+  },
+  "ancien_co": {
+   "avis_min_ouvrables": 2,
+   "avis_max_ouvrables": 7
+  },
+  "hypotheque": {
+   "mois": 4,
+   "interet": 5,
+   "jalons": [
+    30,
+    15,
+    7
+   ]
+  },
+  "variation": {
+   "seuil_bas": 0.8,
+   "seuil_haut": 1.2,
+   "part_fixe_defaut": 25,
+   "part_fixe_min": 10,
+   "part_fixe_max": 50,
+   "unites": [
+    "m²",
+    "m³",
+    "m",
+    "pce"
+   ],
+   "q0": 100,
+   "q1": 160,
+   "pu0": 120
+  }
+ },
+ "situation": {
+  "tva": 8.1,
+  "retenue": {
+   "seuil": 500000,
+   "taux": 10,
+   "taux_haut": 5,
+   "minimum": 50000,
+   "plafond": 2000000
+  }
+ },
+ "surfaces": {
+  "cube116": {
+   "bas": 8,
+   "haut": 12,
+   "milieu": 10
+  }
+ },
+ "tresorerie_sia": {
+  "retenue": {
+   "taux": 10,
+   "seuil": 500000,
+   "taux_haut": 5,
+   "minimum": 50000,
+   "plafond": 2000000
+  },
+  "caution": {
+   "taux": 10,
+   "seuil": 300000,
+   "taux_haut": 5,
+   "minimum": 30000,
+   "plafond": 2000000
+  }
+ }
+}

@@ -1,0 +1,2978 @@
+{
+ "source": "Barème ACIP 2026 (Art Construction Indice de Prix), page publique https://art-construction.ch/indice-acip/",
+ "edition": 2026,
+ "unite": "CHF/h hors TVA, ouvrier qualifié",
+ "url_index": "https://art-construction.ch/indice-acip/",
+ "metiers": [
+  {
+   "cle": "terrassements",
+   "cfc": "201",
+   "codes_cfc": [
+    "201"
+   ],
+   "metier": "Terrassements",
+   "chapitre_acip": 3,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 97.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 109.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 92.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 95.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 94.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 91.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 99.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 111.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 101.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 97.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 102.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 98.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 100.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 96.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 111.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 98.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 107.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 103.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 99.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 96.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 95.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 99.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 97.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 100.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 97.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 90.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-201-terrassements-tessin"
+    }
+   }
+  },
+  {
+   "cle": "beton-arme",
+   "cfc": "211",
+   "codes_cfc": [
+    "211",
+    "211.4"
+   ],
+   "metier": "Béton armé",
+   "chapitre_acip": 6,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 99.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 111.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 94.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 97.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 96.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 93.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 101.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 113.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 103.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 99.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 104.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 100.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 102.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 98.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 114.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 100.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 109.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 105.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 101.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 98.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 97.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 101.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 99.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 102.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 99.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 92.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-beton-arme-tessin"
+    }
+   }
+  },
+  {
+   "cle": "echafaudages",
+   "cfc": "211",
+   "codes_cfc": [
+    "211",
+    "211.1"
+   ],
+   "metier": "Échafaudages",
+   "chapitre_acip": 4,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 118.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 132.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 112.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 116.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 114.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 111.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 120.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 135.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 123.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 118.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 124.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 119.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 122.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 117.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 136.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 119.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 130.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 125.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 120.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 117.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 116.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 120.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 118.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 122.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 118.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 110.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-echafaudages-tessin"
+    }
+   }
+  },
+  {
+   "cle": "maconnerie",
+   "cfc": "211",
+   "codes_cfc": [
+    "211",
+    "211.5"
+   ],
+   "metier": "Maçonnerie",
+   "chapitre_acip": 5,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 108.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 121.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 102.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 106.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 104.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 101.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 110.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 123.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 112.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 108.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 113.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 109.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 111.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 107.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 124.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 109.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 119.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 114.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 110.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 107.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 106.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 110.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 108.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 111.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 108.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 100.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-211-maconnerie-tessin"
+    }
+   }
+  },
+  {
+   "cle": "charpente-metallique",
+   "cfc": "213",
+   "codes_cfc": [
+    "213"
+   ],
+   "metier": "Charpente métallique",
+   "chapitre_acip": 7,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 117.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 131.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 111.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 114.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 113.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 110.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 119.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 133.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 122.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 117.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 123.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 118.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 120.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 116.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 134.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 118.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 129.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 124.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 119.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 116.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 114.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 119.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 117.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 120.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 117.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 109.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-213-charpente-metallique-tessin"
+    }
+   }
+  },
+  {
+   "cle": "charpente-bois",
+   "cfc": "214",
+   "codes_cfc": [
+    "214"
+   ],
+   "metier": "Charpente bois",
+   "chapitre_acip": 8,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 97.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 109.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 93.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 95.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 94.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 92.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 99.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 111.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 101.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 97.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 102.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 98.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 100.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 96.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 112.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 98.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 107.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 103.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 99.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 96.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 95.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 99.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 97.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 100.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 97.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 91.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-214-charpente-bois-tessin"
+    }
+   }
+  },
+  {
+   "cle": "fenetres-menuiserie",
+   "cfc": "221",
+   "codes_cfc": [
+    "221",
+    "273"
+   ],
+   "metier": "Fenêtres et menuiserie",
+   "chapitre_acip": 18,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 112.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 126.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 107.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 110.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 109.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 106.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 115.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 128.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 117.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 112.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 118.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 113.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 116.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 111.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 129.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 113.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 124.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 119.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 115.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 111.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 110.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 115.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 112.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 116.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 112.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 104.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-221-fenetres-menuiserie-tessin"
+    }
+   }
+  },
+  {
+   "cle": "ferblanterie",
+   "cfc": "222",
+   "codes_cfc": [
+    "222"
+   ],
+   "metier": "Ferblanterie",
+   "chapitre_acip": 10,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 122.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 137.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 116.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 120.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 118.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 115.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 125.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 139.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 127.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 122.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 128.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 123.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 126.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 121.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 140.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 123.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 134.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 129.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 125.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 121.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 120.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 125.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 122.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 126.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 122.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 113.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-222-ferblanterie-tessin"
+    }
+   }
+  },
+  {
+   "cle": "couverture",
+   "cfc": "224",
+   "codes_cfc": [
+    "224"
+   ],
+   "metier": "Couverture",
+   "chapitre_acip": 11,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 132.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 148.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 125.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 129.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 128.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 124.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 134.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 150.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 137.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 132.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 138.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 133.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 136.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 130.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 152.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 133.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 145.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 140.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 134.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 130.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 129.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 134.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 132.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 136.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 132.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 123.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-couverture-tessin"
+    }
+   }
+  },
+  {
+   "cle": "etancheite-isolation",
+   "cfc": "224",
+   "codes_cfc": [
+    "224",
+    "224.1"
+   ],
+   "metier": "Étanchéité et isolation",
+   "chapitre_acip": 12,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 129.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 144.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 122.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 126.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 125.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 121.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 132.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 147.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 134.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 129.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 135.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 130.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 133.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 128.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 148.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 130.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 142.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 137.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 132.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 128.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 126.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 132.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 129.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 133.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 129.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 120.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-224-etancheite-isolation-tessin"
+    }
+   }
+  },
+  {
+   "cle": "volets-stores",
+   "cfc": "228",
+   "codes_cfc": [
+    "228"
+   ],
+   "metier": "Volets et stores",
+   "chapitre_acip": 21,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 114.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 128.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 109.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 112.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 111.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 107.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 117.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 130.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 119.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 114.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 120.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 116.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 118.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 113.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 132.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 116.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 126.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 121.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 117.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 113.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 112.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 117.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 114.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 118.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 114.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 106.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-228-volets-stores-tessin"
+    }
+   }
+  },
+  {
+   "cle": "electricite",
+   "cfc": "232",
+   "codes_cfc": [
+    "232",
+    "233"
+   ],
+   "metier": "Électricité",
+   "chapitre_acip": 13,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 143.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 160.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 136.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 140.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 139.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 134.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 146.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 163.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 149.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 143.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 150.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 145.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 147.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 142.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 165.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 145.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 157.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 152.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 146.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 142.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 140.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 146.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 143.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 147.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 143.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 133.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-232-electricite-tessin"
+    }
+   }
+  },
+  {
+   "cle": "chauffage-ventilation",
+   "cfc": "242",
+   "codes_cfc": [
+    "242",
+    "244"
+   ],
+   "metier": "Chauffage et ventilation",
+   "chapitre_acip": 14,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 124.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 139.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 118.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 122.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 120.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 117.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 127.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 142.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 129.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 124.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 130.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 125.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 128.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 123.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 143.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 125.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 137.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 132.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 127.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 123.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 122.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 127.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 124.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 128.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 124.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 115.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-242-chauffage-ventilation-tessin"
+    }
+   }
+  },
+  {
+   "cle": "sanitaire",
+   "cfc": "251",
+   "codes_cfc": [
+    "251"
+   ],
+   "metier": "Installations sanitaires",
+   "chapitre_acip": 15,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 120.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 135.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 114.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 118.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 116.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 113.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 122.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 137.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 125.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 120.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 126.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 121.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 124.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 119.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 138.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 121.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 132.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 127.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 122.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 119.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 118.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 122.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 120.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 124.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 120.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 112.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-251-sanitaire-tessin"
+    }
+   }
+  },
+  {
+   "cle": "platrerie",
+   "cfc": "271",
+   "codes_cfc": [
+    "271"
+   ],
+   "metier": "Plâtrerie et cloisons",
+   "chapitre_acip": 17,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 102.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 114.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 97.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 100.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 99.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 96.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 104.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 117.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 106.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 102.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 107.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 103.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 105.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 101.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 118.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 103.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 112.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 108.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 104.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 101.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 100.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 104.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 102.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 105.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 102.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 95.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-271-platrerie-tessin"
+    }
+   }
+  },
+  {
+   "cle": "construction-metallique",
+   "cfc": "272",
+   "codes_cfc": [
+    "272"
+   ],
+   "metier": "Construction métallique",
+   "chapitre_acip": 19,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 113.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 126.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 107.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 110.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 109.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 106.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 115.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 128.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 117.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 113.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 118.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 114.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 116.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 111.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 129.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 114.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 124.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 119.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 115.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 111.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 110.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 115.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 113.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 116.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 113.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 105.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-272-construction-metallique-tessin"
+    }
+   }
+  },
+  {
+   "cle": "carrelages",
+   "cfc": "281",
+   "codes_cfc": [
+    "281",
+    "281.6",
+    "282"
+   ],
+   "metier": "Carrelages et faïence",
+   "chapitre_acip": 24,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 98.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 110.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 93.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 96.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 95.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 92.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 100.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 112.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 102.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 98.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 103.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 99.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 101.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 97.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 113.45,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 99.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 108.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 104.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 100.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 97.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 96.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 100.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 98.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 101.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 98.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 91.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-carrelages-tessin"
+    }
+   }
+  },
+  {
+   "cle": "parquets",
+   "cfc": "281",
+   "codes_cfc": [
+    "281"
+   ],
+   "metier": "Parquets",
+   "chapitre_acip": 25,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 118.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 132.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 112.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 115.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 114.5,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 110.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 120.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 134.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 122.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 118.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 123.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 119.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 121.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 116.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 135.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 119.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 129.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 125.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 120.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 116.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 115.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 120.4,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 118.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 121.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 118.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 109.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-parquets-tessin"
+    }
+   }
+  },
+  {
+   "cle": "revetements-de-sols",
+   "cfc": "281",
+   "codes_cfc": [
+    "281"
+   ],
+   "metier": "Revêtements de sols",
+   "chapitre_acip": 22,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 100.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 112.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 95.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 98.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 97.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 94.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 102.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 114.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 104.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 100.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 105.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 101.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 103.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 99.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 115.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 101.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 110.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 106.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 102.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 99.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 98.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 102.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 100.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 103.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 100.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 93.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-281-revetements-de-sols-tessin"
+    }
+   }
+  },
+  {
+   "cle": "peinture",
+   "cfc": "285",
+   "codes_cfc": [
+    "285"
+   ],
+   "metier": "Peinture",
+   "chapitre_acip": 27,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 105.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 117.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 99.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 102.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 101.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 98.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 107.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 119.75,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 109.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 105.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 110.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 106.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 108.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 104.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 120.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 106.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 115.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 111.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 107.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 104.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 102.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 107.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 105.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 108.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 105.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 97.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-285-peinture-tessin"
+    }
+   }
+  },
+  {
+   "cle": "nettoyage",
+   "cfc": "287",
+   "codes_cfc": [
+    "287"
+   ],
+   "metier": "Nettoyage de chantier",
+   "chapitre_acip": 28,
+   "cantons": {
+    "VD": {
+     "canton": "Vaud",
+     "regie_qualifie": 93.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-vaud"
+    },
+    "GE": {
+     "canton": "Genève",
+     "regie_qualifie": 105.15,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-geneve"
+    },
+    "VS": {
+     "canton": "Valais",
+     "regie_qualifie": 89.2,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-valais"
+    },
+    "FR": {
+     "canton": "Fribourg",
+     "regie_qualifie": 92.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-fribourg"
+    },
+    "NE": {
+     "canton": "Neuchâtel",
+     "regie_qualifie": 91.1,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-neuchatel"
+    },
+    "JU": {
+     "canton": "Jura",
+     "regie_qualifie": 88.25,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-jura"
+    },
+    "BE": {
+     "canton": "Berne",
+     "regie_qualifie": 95.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-berne"
+    },
+    "ZH": {
+     "canton": "Zurich",
+     "regie_qualifie": 107.05,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-zurich"
+    },
+    "LU": {
+     "canton": "Lucerne",
+     "regie_qualifie": 97.65,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-lucerne"
+    },
+    "UR": {
+     "canton": "Uri",
+     "regie_qualifie": 93.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-uri"
+    },
+    "SZ": {
+     "canton": "Schwytz",
+     "regie_qualifie": 98.6,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-schwytz"
+    },
+    "OW": {
+     "canton": "Obwald",
+     "regie_qualifie": 94.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-obwald"
+    },
+    "NW": {
+     "canton": "Nidwald",
+     "regie_qualifie": 96.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-nidwald"
+    },
+    "GL": {
+     "canton": "Glaris",
+     "regie_qualifie": 92.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-glaris"
+    },
+    "ZG": {
+     "canton": "Zoug",
+     "regie_qualifie": 108.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-zoug"
+    },
+    "SO": {
+     "canton": "Soleure",
+     "regie_qualifie": 94.85,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-soleure"
+    },
+    "BS": {
+     "canton": "Bâle-Ville",
+     "regie_qualifie": 103.3,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-bale-ville"
+    },
+    "BL": {
+     "canton": "Bâle-Campagne",
+     "regie_qualifie": 99.55,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-bale-campagne"
+    },
+    "SH": {
+     "canton": "Schaffhouse",
+     "regie_qualifie": 95.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-schaffhouse"
+    },
+    "AR": {
+     "canton": "Appenzell Rhodes-Extérieures",
+     "regie_qualifie": 92.95,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-appenzell-rhodes-exterieures"
+    },
+    "AI": {
+     "canton": "Appenzell Rhodes-Intérieures",
+     "regie_qualifie": 92.0,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-appenzell-rhodes-interieures"
+    },
+    "SG": {
+     "canton": "Saint-Gall",
+     "regie_qualifie": 95.8,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-saint-gall"
+    },
+    "GR": {
+     "canton": "Grisons",
+     "regie_qualifie": 93.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-grisons"
+    },
+    "AG": {
+     "canton": "Argovie",
+     "regie_qualifie": 96.7,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-argovie"
+    },
+    "TG": {
+     "canton": "Thurgovie",
+     "regie_qualifie": 93.9,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-thurgovie"
+    },
+    "TI": {
+     "canton": "Tessin",
+     "regie_qualifie": 87.35,
+     "url": "https://art-construction.ch/indice-acip/cfc-287-nettoyage-tessin"
+    }
+   }
+  }
+ ]
+}

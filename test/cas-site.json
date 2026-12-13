@@ -1,0 +1,797 @@
+{
+ "note": "Résultats calculés par le code JavaScript des calculateurs en ligne de art-construction.ch (outils 3.1, 3.2, 3.3, 3.10, 4.3, 5.1), le 2026-12-13.",
+ "cas": {
+  "situation": [
+   {
+    "p": {
+     "regime": "sia",
+     "contrat": 250000,
+     "brut": 150000,
+     "rabais": 5,
+     "prorata": 1.5,
+     "escompte": 2,
+     "acomptes": 80000,
+     "tauxCo": 0,
+     "final": false,
+     "etranger": false
+    },
+    "r": {
+     "net": 142500,
+     "retenue": 14250,
+     "retDeduite": 14250,
+     "prorata": 2137.5,
+     "escompte": 2850,
+     "netHt": 43262.5,
+     "tva": 3504.25,
+     "impotAcq": 0,
+     "ttc": 46766.75,
+     "avancement": 60,
+     "retFinale": 25000
+    }
+   },
+   {
+    "p": {
+     "regime": "co",
+     "contrat": 0,
+     "brut": 150000,
+     "rabais": 0,
+     "prorata": 0,
+     "escompte": 0,
+     "acomptes": 0,
+     "tauxCo": 0,
+     "final": false,
+     "etranger": false
+    },
+    "r": {
+     "net": 150000,
+     "retenue": 0,
+     "retDeduite": 0,
+     "prorata": 0,
+     "escompte": 0,
+     "netHt": 150000,
+     "tva": 12150,
+     "impotAcq": 0,
+     "ttc": 162150,
+     "avancement": null,
+     "retFinale": 0
+    }
+   },
+   {
+    "p": {
+     "regime": "co",
+     "contrat": 0,
+     "brut": 1234.56,
+     "rabais": 0,
+     "prorata": 0,
+     "escompte": 0,
+     "acomptes": 0,
+     "tauxCo": 0,
+     "final": false,
+     "etranger": false
+    },
+    "r": {
+     "net": 1234.56,
+     "retenue": 0,
+     "retDeduite": 0,
+     "prorata": 0,
+     "escompte": 0,
+     "netHt": 1234.56,
+     "tva": 100,
+     "impotAcq": 0,
+     "ttc": 1334.56,
+     "avancement": null,
+     "retFinale": 0
+    }
+   },
+   {
+    "p": {
+     "regime": "co",
+     "contrat": 0,
+     "brut": 99.99,
+     "rabais": 0,
+     "prorata": 0,
+     "escompte": 0,
+     "acomptes": 0,
+     "tauxCo": 0,
+     "final": false,
+     "etranger": false
+    },
+    "r": {
+     "net": 99.99,
+     "retenue": 0,
+     "retDeduite": 0,
+     "prorata": 0,
+     "escompte": 0,
+     "netHt": 99.99,
+     "tva": 8.1,
+     "impotAcq": 0,
+     "ttc": 108.09,
+     "avancement": null,
+     "retFinale": 0
+    }
+   },
+   {
+    "p": {
+     "regime": "sia",
+     "contrat": 1200000,
+     "brut": 640000,
+     "rabais": 3,
+     "prorata": 1.5,
+     "escompte": 2,
+     "acomptes": 300000,
+     "tauxCo": 0,
+     "final": false,
+     "etranger": false
+    },
+    "r": {
+     "net": 620800,
+     "retenue": 50000,
+     "retDeduite": 50000,
+     "prorata": 9312,
+     "escompte": 12416,
+     "netHt": 249072,
+     "tva": 20174.85,
+     "impotAcq": 0,
+     "ttc": 269246.85,
+     "avancement": 53.3,
+     "retFinale": 60000
+    }
+   },
+   {
+    "p": {
+     "regime": "sia",
+     "contrat": 1200000,
+     "brut": 1200000,
+     "rabais": 3,
+     "prorata": 1.5,
+     "escompte": 2,
+     "acomptes": 900000,
+     "tauxCo": 0,
+     "final": true,
+     "etranger": false
+    },
+    "r": {
+     "net": 1164000,
+     "retenue": 58200,
+     "retDeduite": 0,
+     "prorata": 17460,
+     "escompte": 23280,
+     "netHt": 223260,
+     "tva": 18084.05,
+     "impotAcq": 0,
+     "ttc": 241344.05,
+     "avancement": 100,
+     "retFinale": 60000
+    }
+   },
+   {
+    "p": {
+     "regime": "co",
+     "contrat": 80000,
+     "brut": 50000,
+     "rabais": 0,
+     "prorata": 0,
+     "escompte": 0,
+     "acomptes": 10000,
+     "tauxCo": 5,
+     "final": false,
+     "etranger": true
+    },
+    "r": {
+     "net": 50000,
+     "retenue": 2500,
+     "retDeduite": 2500,
+     "prorata": 0,
+     "escompte": 0,
+     "netHt": 37500,
+     "tva": 0,
+     "impotAcq": 3037.5,
+     "ttc": 37500,
+     "avancement": 62.5,
+     "retFinale": 4000
+    }
+   }
+  ],
+  "retenue": [
+   {
+    "m": 0,
+    "retenue": 0,
+    "cautionnement": 0
+   },
+   {
+    "m": 1000,
+    "retenue": 100,
+    "cautionnement": 100
+   },
+   {
+    "m": 299999.99,
+    "retenue": 30000,
+    "cautionnement": 30000
+   },
+   {
+    "m": 300000,
+    "retenue": 30000,
+    "cautionnement": 30000
+   },
+   {
+    "m": 300000.01,
+    "retenue": 30000,
+    "cautionnement": 30000
+   },
+   {
+    "m": 450000,
+    "retenue": 45000,
+    "cautionnement": 30000
+   },
+   {
+    "m": 499999.99,
+    "retenue": 50000,
+    "cautionnement": 30000
+   },
+   {
+    "m": 500000,
+    "retenue": 50000,
+    "cautionnement": 30000
+   },
+   {
+    "m": 500000.01,
+    "retenue": 50000,
+    "cautionnement": 30000
+   },
+   {
+    "m": 999999.99,
+    "retenue": 50000,
+    "cautionnement": 50000
+   },
+   {
+    "m": 1000000,
+    "retenue": 50000,
+    "cautionnement": 50000
+   },
+   {
+    "m": 1000000.01,
+    "retenue": 50000,
+    "cautionnement": 50000
+   },
+   {
+    "m": 39999999,
+    "retenue": 1999999.95,
+    "cautionnement": 1999999.95
+   },
+   {
+    "m": 40000000,
+    "retenue": 2000000,
+    "cautionnement": 2000000
+   },
+   {
+    "m": 40000001,
+    "retenue": 2000000,
+    "cautionnement": 2000000
+   },
+   {
+    "m": 60000000,
+    "retenue": 2000000,
+    "cautionnement": 2000000
+   }
+  ],
+  "garantie": [
+   {
+    "p": {
+     "regime": "sia",
+     "conclusion": "nouveau",
+     "nature": "cache",
+     "reception": "2026-03-15",
+     "decouverte": "2028-03-01",
+     "montant": 450000
+    },
+    "r": {
+     "finDenonciation": "2028-03-15",
+     "prescription": "2031-03-15",
+     "prescription10": "2036-03-15",
+     "alertes": [],
+     "statut": "ok",
+     "avis": {
+      "type": "60j",
+      "date": "2028-04-30",
+      "art": "art. 367 al. 1bis et 370 al. 4 CO (nouveau droit)",
+      "note": "le délai de 60 jours dépasse la fin des 2 ans : le plus long des deux délais s'applique"
+     },
+     "preuve": "entrepreneur",
+     "retenue": 45000,
+     "cautionnement": 30000
+    }
+   },
+   {
+    "p": {
+     "regime": "sia",
+     "conclusion": "nouveau",
+     "nature": "cache",
+     "reception": "2026-03-15",
+     "decouverte": "2027-06-10",
+     "montant": 120000,
+     "aujourdhui": "2027-06-12"
+    },
+    "r": {
+     "finDenonciation": "2028-03-15",
+     "prescription": "2031-03-15",
+     "prescription10": "2036-03-15",
+     "alertes": [],
+     "statut": "ok",
+     "avis": {
+      "type": "libre",
+      "date": "2028-03-15",
+      "art": "art. 172 et 173 SIA 118",
+      "note": "avis libre pendant les 2 ans suivant la réception"
+     },
+     "preuve": "entrepreneur",
+     "retenue": 12000,
+     "cautionnement": 12000,
+     "restant": 277
+    }
+   },
+   {
+    "p": {
+     "regime": "sia",
+     "conclusion": "nouveau",
+     "nature": "cache",
+     "reception": "2026-03-15",
+     "decouverte": "2029-01-20",
+     "montant": 0
+    },
+    "r": {
+     "finDenonciation": "2028-03-15",
+     "prescription": "2031-03-15",
+     "prescription10": "2036-03-15",
+     "alertes": [],
+     "statut": "ok",
+     "avis": {
+      "type": "60j",
+      "date": "2029-03-21",
+      "art": "art. 179 al. 2 SIA 118 et art. 367 al. 1bis, 370 al. 4 CO (nouveau droit)",
+      "note": "défaut caché découvert après les 2 ans : 60 jours dès la découverte"
+     },
+     "preuve": "client",
+     "retenue": 0,
+     "cautionnement": 0
+    }
+   },
+   {
+    "p": {
+     "regime": "sia",
+     "conclusion": "ancien",
+     "nature": "cache",
+     "reception": "2025-05-02",
+     "decouverte": "2027-08-06",
+     "montant": 0,
+     "aujourdhui": "2027-08-06"
+    },
+    "r": {
+     "finDenonciation": "2027-05-02",
+     "prescription": "2030-05-02",
+     "prescription10": "2035-05-02",
+     "alertes": [],
+     "statut": "ok",
+     "avis": {
+      "type": "immediat",
+      "date": null,
+      "art": "art. 179 al. 2 SIA 118",
+      "note": "défaut caché découvert après les 2 ans : avis aussitôt après la découverte",
+      "fenetre": [
+       "2027-08-10",
+       "2027-08-17"
+      ]
+     },
+     "preuve": "client",
+     "retenue": 0,
+     "cautionnement": 0,
+     "restant": 11
+    }
+   },
+   {
+    "p": {
+     "regime": "co",
+     "conclusion": "nouveau",
+     "nature": "apparent",
+     "reception": "2026-10-31",
+     "decouverte": "2026-11-15",
+     "montant": 0
+    },
+    "r": {
+     "finDenonciation": null,
+     "prescription": "2031-10-31",
+     "prescription10": null,
+     "alertes": [],
+     "statut": "ok",
+     "avis": {
+      "type": "60j",
+      "date": "2026-12-30",
+      "art": "art. 367 al. 1bis CO (nouveau droit)",
+      "note": "défaut apparent : 60 jours"
+     },
+     "preuve": "client",
+     "retenue": null,
+     "cautionnement": null
+    }
+   },
+   {
+    "p": {
+     "regime": "co",
+     "conclusion": "nouveau",
+     "nature": "cache",
+     "reception": "2026-01-31",
+     "decouverte": "2030-12-30",
+     "montant": 0
+    },
+    "r": {
+     "finDenonciation": null,
+     "prescription": "2031-01-31",
+     "prescription10": null,
+     "alertes": [],
+     "statut": "ok",
+     "avis": {
+      "type": "60j",
+      "date": "2031-02-28",
+      "art": "art. 370 al. 4 CO (nouveau droit)",
+      "note": "défaut caché : 60 jours dès la découverte"
+     },
+     "preuve": "client",
+     "retenue": null,
+     "cautionnement": null
+    }
+   },
+   {
+    "p": {
+     "regime": "co",
+     "conclusion": "ancien",
+     "nature": "cache",
+     "reception": "2024-02-29",
+     "decouverte": "2025-12-19",
+     "montant": 0
+    },
+    "r": {
+     "finDenonciation": null,
+     "prescription": "2029-02-28",
+     "prescription10": null,
+     "alertes": [],
+     "statut": "ok",
+     "avis": {
+      "type": "immediat",
+      "date": null,
+      "art": "art. 367 al. 1 et 370 al. 3 CO (ancien droit)",
+      "note": "avis immédiat dès la découverte",
+      "fenetre": [
+       "2025-12-23",
+       "2025-12-30"
+      ]
+     },
+     "preuve": "client",
+     "retenue": null,
+     "cautionnement": null
+    }
+   },
+   {
+    "p": {
+     "regime": "sia",
+     "conclusion": "nouveau",
+     "nature": "cache",
+     "reception": "2024-02-29",
+     "decouverte": "2030-03-01",
+     "montant": 0
+    },
+    "r": {
+     "finDenonciation": "2026-02-28",
+     "prescription": "2029-02-28",
+     "prescription10": "2034-02-28",
+     "alertes": [],
+     "statut": "prescrit",
+     "avis": {
+      "type": "60j",
+      "date": "2030-04-30",
+      "art": "art. 179 al. 2 SIA 118 et art. 367 al. 1bis, 370 al. 4 CO (nouveau droit)",
+      "note": "défaut caché découvert après les 2 ans : 60 jours dès la découverte"
+     },
+     "preuve": "client",
+     "retenue": 0,
+     "cautionnement": 0
+    }
+   }
+  ],
+  "hypotheque": [
+   {
+    "p": {
+     "achevement": "2026-10-31",
+     "montant": 85000,
+     "exigibilite": "2026-11-30",
+     "aujourdhui": "2027-01-15"
+    },
+    "r": {
+     "butoir": "2027-02-28",
+     "surete": "2027-02-26",
+     "jalons": [
+      {
+       "jours": 30,
+       "date": "2027-01-29"
+      },
+      {
+       "jours": 15,
+       "date": "2027-02-13"
+      },
+      {
+       "jours": 7,
+       "date": "2027-02-21"
+      }
+     ],
+     "retouche": false,
+     "weekend": true,
+     "restant": 44,
+     "interetsButoir": 1047.95,
+     "interetsAujourdhui": 535.62,
+     "joursRetard": 46
+    }
+   },
+   {
+    "p": {
+     "achevement": "2026-04-30",
+     "montant": 0
+    },
+    "r": {
+     "butoir": "2026-08-30",
+     "surete": "2026-08-28",
+     "jalons": [
+      {
+       "jours": 30,
+       "date": "2026-07-31"
+      },
+      {
+       "jours": 15,
+       "date": "2026-08-15"
+      },
+      {
+       "jours": 7,
+       "date": "2026-08-23"
+      }
+     ],
+     "retouche": false,
+     "weekend": true
+    }
+   },
+   {
+    "p": {
+     "achevement": "2027-01-05",
+     "montant": 12500.5,
+     "exigibilite": "2027-02-04",
+     "aujourdhui": "2027-04-01"
+    },
+    "r": {
+     "butoir": "2027-05-05",
+     "surete": "2027-05-05",
+     "jalons": [
+      {
+       "jours": 30,
+       "date": "2027-04-05"
+      },
+      {
+       "jours": 15,
+       "date": "2027-04-20"
+      },
+      {
+       "jours": 7,
+       "date": "2027-04-28"
+      }
+     ],
+     "retouche": false,
+     "weekend": false,
+     "restant": 34,
+     "interetsButoir": 154.12,
+     "interetsAujourdhui": 95.89,
+     "joursRetard": 56
+    }
+   },
+   {
+    "p": {
+     "achevement": "2026-08-02",
+     "montant": 1000
+    },
+    "r": {
+     "butoir": "2026-12-02",
+     "surete": "2026-12-02",
+     "jalons": [
+      {
+       "jours": 30,
+       "date": "2026-11-02"
+      },
+      {
+       "jours": 15,
+       "date": "2026-11-17"
+      },
+      {
+       "jours": 7,
+       "date": "2026-11-25"
+      }
+     ],
+     "retouche": false,
+     "weekend": false
+    }
+   }
+  ],
+  "variation": [
+   {
+    "p": {
+     "q0": 100,
+     "q1": 160,
+     "pu0": 120,
+     "partFixe": 25
+    },
+    "r": {
+     "seuilBas": 80,
+     "seuilHaut": 120,
+     "fraisFixesUnit": 30,
+     "coutVariableUnit": 90,
+     "cas": 3,
+     "tranche1": 14400,
+     "excedent": 40,
+     "puExcedent": 90,
+     "tranche2": 3600,
+     "total": 18000,
+     "sansAvenant": 19200,
+     "ecartTotal": -1200
+    }
+   },
+   {
+    "p": {
+     "q0": 100,
+     "q1": 50,
+     "pu0": 120,
+     "partFixe": 25
+    },
+    "r": {
+     "seuilBas": 80,
+     "seuilHaut": 120,
+     "fraisFixesUnit": 30,
+     "coutVariableUnit": 90,
+     "cas": 2,
+     "fraisFixesNonAmortis": 900,
+     "puCompense": 138,
+     "montantBase": 6000,
+     "total": 6900,
+     "ecartTotal": 900
+    }
+   },
+   {
+    "p": {
+     "q0": 100,
+     "q1": 95,
+     "pu0": 120,
+     "partFixe": 25
+    },
+    "r": {
+     "seuilBas": 80,
+     "seuilHaut": 120,
+     "fraisFixesUnit": 30,
+     "coutVariableUnit": 90,
+     "cas": 1,
+     "total": 11400,
+     "ecartTotal": 0
+    }
+   },
+   {
+    "p": {
+     "q0": 250,
+     "q1": 400,
+     "pu0": 38.5,
+     "partFixe": 30,
+     "puExcedent": 30
+    },
+    "r": {
+     "seuilBas": 200,
+     "seuilHaut": 300,
+     "fraisFixesUnit": 11.549999999999999,
+     "coutVariableUnit": 26.95,
+     "cas": 3,
+     "tranche1": 11550,
+     "excedent": 100,
+     "puExcedent": 30,
+     "tranche2": 3000,
+     "total": 14550,
+     "sansAvenant": 15400,
+     "ecartTotal": -850
+    }
+   },
+   {
+    "p": {
+     "q0": 80,
+     "q1": 0,
+     "pu0": 55,
+     "partFixe": 20
+    },
+    "r": {
+     "seuilBas": 64,
+     "seuilHaut": 96,
+     "fraisFixesUnit": 11,
+     "coutVariableUnit": 44,
+     "cas": 2,
+     "fraisFixesNonAmortis": 704,
+     "puCompense": null,
+     "montantBase": 0,
+     "total": 704,
+     "ecartTotal": 704
+    }
+   },
+   {
+    "p": {
+     "q0": 100,
+     "q1": 120,
+     "pu0": 10,
+     "partFixe": 25
+    },
+    "r": {
+     "seuilBas": 80,
+     "seuilHaut": 120,
+     "fraisFixesUnit": 2.5,
+     "coutVariableUnit": 7.5,
+     "cas": 1,
+     "total": 1200,
+     "ecartTotal": 0
+    }
+   }
+  ],
+  "surfaces": [
+   {
+    "p": {
+     "terrain": 800,
+     "emprise": 160,
+     "hs": 2,
+     "ss": 1,
+     "hauteur": 2.85,
+     "rSi": 15,
+     "rDeg": 20,
+     "prix": 880
+    },
+    "r": {
+     "sp": 480,
+     "si": 72,
+     "sn": 408,
+     "su": 326.4,
+     "sd": 81.6,
+     "sre": 320,
+     "ibus": 0.4,
+     "volume": 1368,
+     "v116bas": 1477.44,
+     "v116haut": 1532.16,
+     "v116": 1504.8,
+     "cout": 1203840,
+     "prix116bas": 785.71,
+     "prix116haut": 814.81
+    }
+   },
+   {
+    "p": {
+     "terrain": 0,
+     "emprise": 412.5,
+     "hs": 5,
+     "ss": 2,
+     "hauteur": 3.1,
+     "rSi": 12,
+     "rDeg": 18,
+     "prix": 0
+    },
+    "r": {
+     "sp": 2887.5,
+     "si": 346.5,
+     "sn": 2541,
+     "su": 2083.62,
+     "sd": 457.38,
+     "sre": 2062.5,
+     "ibus": null,
+     "volume": 8951.25,
+     "v116bas": 9667.35,
+     "v116haut": 10025.4,
+     "v116": 9846.38,
+     "cout": 0,
+     "prix116bas": 0,
+     "prix116haut": 0
+    }
+   }
+  ]
+ }
+}
